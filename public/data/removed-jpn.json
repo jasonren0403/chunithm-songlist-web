@@ -1,1 +1,871 @@
-[]
+[
+  {
+    "id": "2584",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "勇者",
+    "reading": "ユウシヤ",
+    "artist": "YOASOBI「葬送のフリーレン」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "8+",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/a1b3309dc43d04d5.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1718848800000,
+      "lev_adv": 1718848800000,
+      "lev_exp": 1718848800000,
+      "lev_mas": 1718848800000
+    },
+    "added_at": 1718848800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2494",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "アイドル",
+    "reading": "アイトル",
+    "artist": "YOASOBI",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9+",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/8a7411e0baae4915.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1702519200000,
+      "lev_adv": 1702519200000,
+      "lev_exp": 1702519200000,
+      "lev_mas": 1702519200000
+    },
+    "added_at": 1702519200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2586",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "唱",
+    "reading": "シヨウ",
+    "artist": "Ado",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "8",
+    "lev_mas": "12+",
+    "lev_ult": "14",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/2274030518738fc8.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1718848800000,
+      "lev_adv": 1718848800000,
+      "lev_exp": 1718848800000,
+      "lev_mas": 1718848800000,
+      "lev_ult": 1752631200000
+    },
+    "added_at": 1718848800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2491",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "可愛くてごめん",
+    "reading": "カワイクテコメン",
+    "artist": "HoneyWorks feat. ちゅーたん(CV:早見沙織)",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/175628cd37c4ac4e.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1702519200000,
+      "lev_adv": 1702519200000,
+      "lev_exp": 1702519200000,
+      "lev_mas": 1702519200000
+    },
+    "added_at": 1702519200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2618",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ReCoda",
+    "reading": "RECODA",
+    "artist": "TRUE「響け！ユーフォニアム３」",
+    "lev_bas": "2",
+    "lev_adv": "6",
+    "lev_exp": "8+",
+    "lev_mas": "12",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/5b6356563af4005e.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1722477600000,
+      "lev_adv": 1722477600000,
+      "lev_exp": 1722477600000,
+      "lev_mas": 1722477600000
+    },
+    "added_at": 1722477600000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2675",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "トゥッティ！",
+    "reading": "トウツテイ",
+    "artist": "北宇治カルテット [黄前久美子 (CV.黒沢ともよ)、加藤葉月 (CV.朝井彩加)、川島緑輝 (CV.豊田萌絵)、高坂麗奈 (CV.安済知佳)]「響け！ユーフォニアム」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/2d4fcdec9e2ee004.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1722477600000,
+      "lev_adv": 1722477600000,
+      "lev_exp": 1722477600000,
+      "lev_mas": 1722477600000
+    },
+    "added_at": 1722477600000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2497",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "アイデン貞貞メルトダウン",
+    "reading": "アイテンテイテイメルトタウン",
+    "artist": "えなこ feat. P丸様。「お兄ちゃんはおしまい！」",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9+",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9db02942734bd7a7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1706148000000,
+      "lev_adv": 1706148000000,
+      "lev_exp": 1706148000000,
+      "lev_mas": 1706148000000
+    },
+    "added_at": 1706148000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2498",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ひめごと＊クライシスターズ",
+    "reading": "ヒメコトクライシスタウス",
+    "artist": "ONIMAI SISTERS（高野麻里佳・石原夏織・金元寿子・津田美波）「お兄ちゃんはおしまい！」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/95cceb2d69e05cd0.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1706148000000,
+      "lev_adv": 1706148000000,
+      "lev_exp": 1706148000000,
+      "lev_mas": 1706148000000
+    },
+    "added_at": 1706148000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2585",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "カオスが極まる",
+    "reading": "カオスカキワマル",
+    "artist": "UNISON SQUARE GARDEN「ブルーロック」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b77408768afa58d4.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1718848800000,
+      "lev_adv": 1718848800000,
+      "lev_exp": 1718848800000,
+      "lev_mas": 1718848800000
+    },
+    "added_at": 1718848800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2492",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "トウキョウ・シャンディ・ランデヴ feat. 花譜, ツミキ",
+    "reading": "トウキヨウシヤンテイランテウ",
+    "artist": "MAISONdes",
+    "lev_bas": "2",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9159db0de6b0c305.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1702519200000,
+      "lev_adv": 1702519200000,
+      "lev_exp": 1702519200000,
+      "lev_mas": 1702519200000
+    },
+    "added_at": 1702519200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2490",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ALIVE",
+    "reading": "ALIVE",
+    "artist": "ClariS「リコリス・リコイル」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b7ec25d973052f3c.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1702519200000,
+      "lev_adv": 1702519200000,
+      "lev_exp": 1702519200000,
+      "lev_mas": 1702519200000
+    },
+    "added_at": 1702519200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2504",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "とまどい→レシピ",
+    "reading": "トマトイレシヒ",
+    "artist": "みかくにんぐッ！「未確認で進行形」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "8",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/38f77941c4eb6fc7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1715220000000,
+      "lev_adv": 1715220000000,
+      "lev_exp": 1715220000000,
+      "lev_mas": 1715220000000
+    },
+    "added_at": 1715220000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2495",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "STORM",
+    "reading": "STORM",
+    "artist": "JAM Project featuring 水木一郎、影山ヒロノブ",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "12",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9d4b0ac6f5244d48.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1702519200000,
+      "lev_adv": 1702519200000,
+      "lev_exp": 1702519200000,
+      "lev_mas": 1702519200000
+    },
+    "added_at": 1702519200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "560",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "未来イマジネーション！",
+    "reading": "ミライイマシネウシヨン",
+    "artist": "SPRiNGS「温泉むすめ」",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9018fbf8969ec5c1.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1522893600000,
+      "lev_adv": 1522893600000,
+      "lev_exp": 1522893600000,
+      "lev_mas": 1522893600000
+    },
+    "added_at": 1522893600000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "561",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "純情-SAKURA-",
+    "reading": "シユンシヨウSAKURA",
+    "artist": "SPRiNGS「温泉むすめ」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/eff4f213a2328a1f.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1522893600000,
+      "lev_adv": 1522893600000,
+      "lev_exp": 1522893600000,
+      "lev_mas": 1522893600000
+    },
+    "added_at": 1522893600000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2542",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Burn it All",
+    "reading": "BURNITALL",
+    "artist": "Cosmograph「勝利の女神：NIKKE」",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "12",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b98972fbfd78a11d.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1712800800000,
+      "lev_adv": 1712800800000,
+      "lev_exp": 1712800800000,
+      "lev_mas": 1712800800000
+    },
+    "added_at": 1712800800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2543",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Stronghold LandEater",
+    "reading": "STRONGHOLDLANDEATER",
+    "artist": "Cosmograph「勝利の女神：NIKKE」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "11",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b5af61d989302ad5.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1712800800000,
+      "lev_adv": 1712800800000,
+      "lev_exp": 1712800800000,
+      "lev_mas": 1712800800000
+    },
+    "added_at": 1712800800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2587",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "美少女無罪♡パイレーツ",
+    "reading": "ヒシヨウシヨムサイハイレウツ",
+    "artist": "宝鐘マリン（ホロライブ）",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/6d85a62c5e9dcae8.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1718848800000,
+      "lev_adv": 1718848800000,
+      "lev_exp": 1718848800000,
+      "lev_mas": 1718848800000
+    },
+    "added_at": 1718848800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2499",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Stellar Stellar",
+    "reading": "STELLARSTELLAR",
+    "artist": "星街すいせい（ホロライブ）",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b1b2a6153daf67e7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1706148000000,
+      "lev_adv": 1706148000000,
+      "lev_exp": 1706148000000,
+      "lev_mas": 1706148000000
+    },
+    "added_at": 1706148000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2496",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "さくゆいたいそう",
+    "reading": "サクユイタイソウ",
+    "artist": "さくゆい",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/da2cdaccbcc16009.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1703124000000,
+      "lev_adv": 1703124000000,
+      "lev_exp": 1703124000000,
+      "lev_mas": 1703124000000
+    },
+    "added_at": 1703124000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2611",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "匿名M",
+    "reading": "トクメイM",
+    "artist": "ピノキオピー",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "8+",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/64720792e35377e7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1720058400000,
+      "lev_adv": 1720058400000,
+      "lev_exp": 1720058400000,
+      "lev_mas": 1720058400000
+    },
+    "added_at": 1720058400000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "2508",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "リレイアウター",
+    "reading": "リレイアウタウ",
+    "artist": "稲葉曇",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/e6ff48a21f6f9dea.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1703124000000,
+      "lev_adv": 1703124000000,
+      "lev_exp": 1703124000000,
+      "lev_mas": 1703124000000
+    },
+    "added_at": 1703124000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "1007",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "ベノム",
+    "reading": "ヘノム",
+    "artist": "かいりきベア",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/04e93a25ca5b2e8f.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1611194400000,
+      "lev_adv": 1611194400000,
+      "lev_exp": 1611194400000,
+      "lev_mas": 1611194400000
+    },
+    "added_at": 1611194400000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "515",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "ヒビカセ",
+    "reading": "ヒヒカセ",
+    "artist": "GigaReol",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/a64212b7df88bddd.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1533780000000,
+      "lev_adv": 1533780000000,
+      "lev_exp": 1533780000000,
+      "lev_mas": 1533780000000
+    },
+    "added_at": 1533780000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "595",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "頓珍漢の宴",
+    "reading": "トンチンカンノエン",
+    "artist": "ピノキオピー",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/ead0c860ee74d442.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1530756000000,
+      "lev_adv": 1530756000000,
+      "lev_exp": 1530756000000,
+      "lev_mas": 1530756000000
+    },
+    "added_at": 1530756000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8311",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "可愛くてごめん",
+    "reading": "カワイクテコメン",
+    "artist": "HoneyWorks feat. ちゅーたん(CV:早見沙織)",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/35e7324e46b3a22a.jpg",
+    "world_end": [
+      {
+        "kanji": "狂",
+        "star": "5"
+      }
+    ],
+    "level_updated_at": {
+      "we:狂|5": 1763604000000
+    },
+    "added_at": 1763604000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8299",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "BRAND NEW STARS!! (ALKALOID ver.)",
+    "reading": "BRANDNEWSTARSALKALOIDVER",
+    "artist": "歌：ALKALOID 作詞：こだまさおり　作曲：桑原聖（Arte Refact）、編曲：脇眞富（Arte Refact）",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/86481b9da6806332.jpg",
+    "world_end": [
+      {
+        "kanji": "招",
+        "star": "9"
+      }
+    ],
+    "level_updated_at": {
+      "we:招|9": 1745460000000
+    },
+    "added_at": 1745460000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8300",
+    "catname": "VARIETY",
+    "newflag": "0",
+    "title": "Blue Noise",
+    "reading": "BLUENOISE",
+    "artist": "from PACA PACA PASSION",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/c63c789ece25b7ce.jpg",
+    "world_end": [
+      {
+        "kanji": "敷",
+        "star": "3"
+      }
+    ],
+    "level_updated_at": {
+      "we:敷|3": 1745460000000
+    },
+    "added_at": 1745460000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8301",
+    "catname": "ORIGINAL",
+    "newflag": "0",
+    "title": "Sunlight Starlight",
+    "reading": "SUNLIGHTSTARLIGHT",
+    "artist": "Palme",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/28c669042470b64d.jpg",
+    "world_end": [
+      {
+        "kanji": "蔵",
+        "star": "7"
+      }
+    ],
+    "level_updated_at": {
+      "we:蔵|7": 1745460000000
+    },
+    "added_at": 1745460000000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8295",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "カオスが極まる",
+    "reading": "カオスカキワマル",
+    "artist": "UNISON SQUARE GARDEN「ブルーロック」",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/893eaf6ba8e6f9d8.jpg",
+    "world_end": [
+      {
+        "kanji": "両",
+        "star": "1"
+      }
+    ],
+    "level_updated_at": {
+      "we:両|1": 1740016800000
+    },
+    "added_at": 1740016800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8293",
+    "catname": "ゲキマイ",
+    "newflag": "0",
+    "title": "花と、雪と、ドラムンベース。",
+    "reading": "ハナトユキトトラムンヘウス",
+    "artist": "kanone feat. せんざい",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/59c87fe70c1afc2a.jpg",
+    "world_end": [
+      {
+        "kanji": "撃",
+        "star": "7"
+      }
+    ],
+    "level_updated_at": {
+      "we:撃|7": 1733968800000
+    },
+    "added_at": 1733968800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8294",
+    "catname": "イロドリミドリ",
+    "newflag": "0",
+    "title": "Ever green Never end",
+    "reading": "EVERGREENNEVEREND",
+    "artist": "月鈴 白奈(CV:高野 麻里佳)",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/1398c296ce9d34f8.jpg",
+    "world_end": [
+      {
+        "kanji": "翔",
+        "star": "3"
+      }
+    ],
+    "level_updated_at": {
+      "we:翔|3": 1733968800000
+    },
+    "added_at": 1733968800000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8227",
+    "catname": "ORIGINAL",
+    "newflag": "0",
+    "title": "Trackless wilderness",
+    "reading": "TRACKLESSWILDERNESS",
+    "artist": "Noah",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/629be924b3383e08.jpg",
+    "world_end": [
+      {
+        "kanji": "狂",
+        "star": "7"
+      }
+    ],
+    "level_updated_at": {
+      "we:狂|7": 1635991200000
+    },
+    "added_at": 1635991200000,
+    "removed_at": 1796868000000
+  },
+  {
+    "id": "8185",
+    "catname": "niconico",
+    "newflag": "0",
+    "title": "ロキ",
+    "reading": "ロキ",
+    "artist": "みきとP",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/c954f41a791b9413.jpg",
+    "world_end": [
+      {
+        "kanji": "割",
+        "star": "3"
+      }
+    ],
+    "level_updated_at": {
+      "we:割|3": 1594864800000
+    },
+    "added_at": 1594864800000,
+    "removed_at": 1796868000000
+  }
+]

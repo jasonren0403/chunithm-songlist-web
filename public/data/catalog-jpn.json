@@ -1,131 +1,60 @@
 [
   {
-    "id": "3070",
+    "id": "3115",
     "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "ふたりのスタートボタン",
-    "reading": "フタリノスタウトホタン",
-    "artist": "歌：リリー・ベイカー（CV：天城サリー）、草壁葵衣（CV：小山内怜央） 作詞・作編曲：TAG「ゲーセン少女と異文化交流」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/dc16c5b06bee8803.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1793239200000,
-      "lev_adv": 1793239200000,
-      "lev_exp": 1793239200000,
-      "lev_mas": 1793239200000
-    },
-    "added_at": 1793239200000
-  },
-  {
-    "id": "3071",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Amusing Flavor",
-    "reading": "AMUSINGFLAVOR",
-    "artist": "歌：リリー・ベイカー（CV：天城サリー） 作詞・作編曲：t+pazolite「ゲーセン少女と異文化交流」",
-    "lev_bas": "4",
-    "lev_adv": "8",
-    "lev_exp": "12+",
-    "lev_mas": "14",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/2da688b835c957b0.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1793239200000,
-      "lev_adv": 1793239200000,
-      "lev_exp": 1793239200000,
-      "lev_mas": 1793239200000
-    },
-    "added_at": 1793239200000
-  },
-  {
-    "id": "3065",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "P-KATSU",
-    "reading": "PKATSU",
-    "artist": "P丸様。",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/3ffbcba18598abf6.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1792634400000,
-      "lev_adv": 1792634400000,
-      "lev_exp": 1792634400000,
-      "lev_mas": 1792634400000
-    },
-    "added_at": 1792634400000
-  },
-  {
-    "id": "3066",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "天天天国地獄国 (feat. ななひら & P丸様。)",
-    "reading": "テンテンテンコクシコクコクFEATナナヒラヒウマルサマ",
-    "artist": "Aiobahn +81",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/d7918752c4fe334c.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1792634400000,
-      "lev_adv": 1792634400000,
-      "lev_exp": 1792634400000,
-      "lev_mas": 1792634400000
-    },
-    "added_at": 1792634400000
-  },
-  {
-    "id": "3057",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Your Reality (Kenji Mizuno Remix)",
-    "reading": "YOURREALITYKENJIMIZUNOREMIX",
-    "artist": "Dan Salvato／水野健治",
+    "newflag": "1",
+    "title": "Ex-Otogibanashi (Anime ver.)",
+    "reading": "EXOTOGIBANASHIANIMEVER",
+    "artist": "ryo (supercell), 月見ヤチヨ (cv.早見沙織)",
     "lev_bas": "2",
     "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "14+",
+    "lev_exp": "9+",
+    "lev_mas": "12+",
+    "lev_ult": "14",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/17909b3112f26d0a.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000,
+      "lev_ult": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3116",
+    "catname": "POPS & ANIME",
+    "newflag": "1",
+    "title": "Reply",
+    "reading": "REPLY",
+    "artist": "kz, かぐや (cv.夏吉ゆうこ)",
+    "lev_bas": "3",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "12+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
-    "image": "images/jpn/140d3c0253db6498.jpg",
+    "image": "images/jpn/afeb2573e365b29c.jpg",
     "world_end": [],
     "level_updated_at": {
-      "lev_bas": 1790301600000,
-      "lev_adv": 1790301600000,
-      "lev_exp": 1790301600000,
-      "lev_mas": 1790301600000
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
     },
-    "added_at": 1790301600000
+    "added_at": 1796868000000
   },
   {
-    "id": "3058",
+    "id": "3099",
     "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "LaVI-Bavellabion",
-    "reading": "LAVIBAVELLABION",
-    "artist": "三木谷奈々 SLAVE.V-V-R",
+    "newflag": "1",
+    "title": "IRIS OUT",
+    "reading": "IRISOUT",
+    "artist": "米津玄師",
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "9+",
@@ -133,303 +62,63 @@
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
-    "image": "images/jpn/1c4aa68762d08b13.jpg",
+    "image": "images/jpn/8f648853a59dd21c.jpg",
     "world_end": [],
     "level_updated_at": {
-      "lev_bas": 1790301600000,
-      "lev_adv": 1790301600000,
-      "lev_exp": 1790301600000,
-      "lev_mas": 1790301600000
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
     },
-    "added_at": 1790301600000
+    "added_at": 1796868000000
   },
   {
-    "id": "3086",
+    "id": "3100",
     "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Colossus",
-    "reading": "COLOSSUS",
-    "artist": "加藤 浩義（ノイジークローク）",
-    "lev_bas": "2",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "14",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/cea4a5cb576a26d7.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1789610400000,
-      "lev_adv": 1789610400000,
-      "lev_exp": 1789610400000,
-      "lev_mas": 1789610400000
-    },
-    "added_at": 1789610400000
-  },
-  {
-    "id": "3041",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Glitch Street",
-    "reading": "GLITCHSTREET",
-    "artist": "KARUT「ブルーアーカイブ -Blue Archive-」",
+    "newflag": "1",
+    "title": "GO GO PARADISE!!",
+    "reading": "GOGOPARADISE",
+    "artist": "GRANRODEO",
     "lev_bas": "3",
     "lev_adv": "6",
-    "lev_exp": "12",
-    "lev_mas": "14+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b867b55593a36114.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1785981600000,
-      "lev_adv": 1785981600000,
-      "lev_exp": 1785981600000,
-      "lev_mas": 1785981600000
-    },
-    "added_at": 1785981600000
-  },
-  {
-    "id": "3042",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Bunny Bunny Carrot Carrot",
-    "reading": "BUNNYBUNNYCARROTCARROT",
-    "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "10+",
-    "lev_mas": "14",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/917f92079061817f.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1785981600000,
-      "lev_adv": 1785981600000,
-      "lev_exp": 1785981600000,
-      "lev_mas": 1785981600000
-    },
-    "added_at": 1785981600000
-  },
-  {
-    "id": "3035",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "ときめき★メテオストライク",
-    "reading": "トキメキメテオストライク",
-    "artist": "水無瀬ミナミ (CV.田村ゆかり)「銀河特急 ミルキー☆サブウェイ」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
+    "lev_exp": "9+",
     "lev_mas": "12+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
-    "image": "images/jpn/0c995f1f790f9666.jpg",
+    "image": "images/jpn/8012d672c8d6ef11.jpg",
     "world_end": [],
     "level_updated_at": {
-      "lev_bas": 1785376800000,
-      "lev_adv": 1785376800000,
-      "lev_exp": 1785376800000,
-      "lev_mas": 1785376800000
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
     },
-    "added_at": 1785376800000
+    "added_at": 1796868000000
   },
   {
-    "id": "3031",
+    "id": "3101",
     "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "シャオシャオ蘭々♪",
-    "reading": "シヤオシヤオランラン",
-    "artist": "いずれ菖蒲か杜若",
+    "newflag": "1",
+    "title": "ウィマーマ・サーガ",
+    "reading": "ウイマウマサウカ",
+    "artist": "しぐれうい (9) vs. しぐれうい (16)",
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "9",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/22e49ceacc2f334c.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1784167200000,
-      "lev_adv": 1784167200000,
-      "lev_exp": 1784167200000,
-      "lev_mas": 1784167200000
-    },
-    "added_at": 1784167200000
-  },
-  {
-    "id": "3032",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "偉大なる悪魔は実は大天使パトラちゃん様なのだ！",
-    "reading": "イタイナルアクマハシツハタイテンシハトラチヤンサマナノタ",
-    "artist": "周防パトラ",
-    "lev_bas": "3",
-    "lev_adv": "7",
-    "lev_exp": "9+",
     "lev_mas": "13+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
-    "image": "images/jpn/3aae93089e19306d.jpg",
+    "image": "images/jpn/55b1ab2e8005f2c3.jpg",
     "world_end": [],
     "level_updated_at": {
-      "lev_bas": 1784167200000,
-      "lev_adv": 1784167200000,
-      "lev_exp": 1784167200000,
-      "lev_mas": 1784167200000
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
     },
-    "added_at": 1784167200000
-  },
-  {
-    "id": "3005",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "ハッピーラッキーチャッピー",
-    "reading": "ハツヒウラツキウチヤツヒウ",
-    "artist": "ano「タコピーの原罪」",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "8+",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/618ebb681eb66c2d.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1782957600000,
-      "lev_adv": 1782957600000,
-      "lev_exp": 1782957600000,
-      "lev_mas": 1782957600000
-    },
-    "added_at": 1782957600000
-  },
-  {
-    "id": "3006",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Bling-Bang-Bang-Born",
-    "reading": "BLINGBANGBANGBORN",
-    "artist": "covered by 光吉猛修",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/8923c7b04e976a54.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1782957600000,
-      "lev_adv": 1782957600000,
-      "lev_exp": 1782957600000,
-      "lev_mas": 1782957600000
-    },
-    "added_at": 1782957600000
-  },
-  {
-    "id": "3007",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "明日の私に幸あれ",
-    "reading": "アシタノワタシニサチアレ",
-    "artist": "ナナヲアカリ",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/0293502f7cf9af2d.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1782957600000,
-      "lev_adv": 1782957600000,
-      "lev_exp": 1782957600000,
-      "lev_mas": 1782957600000
-    },
-    "added_at": 1782957600000
-  },
-  {
-    "id": "3088",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "愛♡スクリ～ム！",
-    "reading": "アイスクリウム",
-    "artist": "AiScReam[黒澤ルビィ(CV.降幡 愛)、上原歩夢(CV.大西亜玖璃)、若菜四季(CV.大熊和奏)]",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "9+",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/746be3b1dd293756.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1782957600000,
-      "lev_adv": 1782957600000,
-      "lev_exp": 1782957600000,
-      "lev_mas": 1782957600000
-    },
-    "added_at": 1782957600000
-  },
-  {
-    "id": "2584",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "勇者",
-    "reading": "ユウシヤ",
-    "artist": "YOASOBI「葬送のフリーレン」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "8+",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/a1b3309dc43d04d5.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1718848800000,
-      "lev_adv": 1718848800000,
-      "lev_exp": 1718848800000,
-      "lev_mas": 1718848800000
-    },
-    "added_at": 1718848800000
-  },
-  {
-    "id": "2494",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "アイドル",
-    "reading": "アイトル",
-    "artist": "YOASOBI",
-    "lev_bas": "3",
-    "lev_adv": "5",
-    "lev_exp": "9+",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/8a7411e0baae4915.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1702519200000,
-      "lev_adv": 1702519200000,
-      "lev_exp": 1702519200000,
-      "lev_mas": 1702519200000
-    },
-    "added_at": 1702519200000
+    "added_at": 1796868000000
   },
   {
     "id": "2010",
@@ -551,55 +240,6 @@
       "lev_mas": 1752631200000
     },
     "added_at": 1752631200000
-  },
-  {
-    "id": "2586",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "唱",
-    "reading": "シヨウ",
-    "artist": "Ado",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "8",
-    "lev_mas": "12+",
-    "lev_ult": "14",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/2274030518738fc8.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1718848800000,
-      "lev_adv": 1718848800000,
-      "lev_exp": 1718848800000,
-      "lev_mas": 1718848800000,
-      "lev_ult": 1752631200000
-    },
-    "added_at": 1718848800000
-  },
-  {
-    "id": "2491",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "可愛くてごめん",
-    "reading": "カワイクテコメン",
-    "artist": "HoneyWorks feat. ちゅーたん(CV:早見沙織)",
-    "lev_bas": "3",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/175628cd37c4ac4e.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1702519200000,
-      "lev_adv": 1702519200000,
-      "lev_exp": 1702519200000,
-      "lev_mas": 1702519200000
-    },
-    "added_at": 1702519200000
   },
   {
     "id": "2176",
@@ -747,6 +387,102 @@
     "added_at": 1772676000000
   },
   {
+    "id": "3035",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ときめき★メテオストライク",
+    "reading": "トキメキメテオストライク",
+    "artist": "水無瀬ミナミ (CV.田村ゆかり)「銀河特急 ミルキー☆サブウェイ」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/0c995f1f790f9666.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1785376800000,
+      "lev_adv": 1785376800000,
+      "lev_exp": 1785376800000,
+      "lev_mas": 1785376800000
+    },
+    "added_at": 1785376800000
+  },
+  {
+    "id": "3070",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ふたりのスタートボタン",
+    "reading": "フタリノスタウトホタン",
+    "artist": "歌：リリー・ベイカー（CV：天城サリー）、草壁葵衣（CV：小山内怜央） 作詞・作編曲：TAG「ゲーセン少女と異文化交流」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/dc16c5b06bee8803.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1793239200000,
+      "lev_adv": 1793239200000,
+      "lev_exp": 1793239200000,
+      "lev_mas": 1793239200000
+    },
+    "added_at": 1793239200000
+  },
+  {
+    "id": "3071",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Amusing Flavor",
+    "reading": "AMUSINGFLAVOR",
+    "artist": "歌：リリー・ベイカー（CV：天城サリー） 作詞・作編曲：t+pazolite「ゲーセン少女と異文化交流」",
+    "lev_bas": "4",
+    "lev_adv": "8",
+    "lev_exp": "12+",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/2da688b835c957b0.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1793239200000,
+      "lev_adv": 1793239200000,
+      "lev_exp": 1793239200000,
+      "lev_mas": 1793239200000
+    },
+    "added_at": 1793239200000
+  },
+  {
+    "id": "3005",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "ハッピーラッキーチャッピー",
+    "reading": "ハツヒウラツキウチヤツヒウ",
+    "artist": "ano「タコピーの原罪」",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "8+",
+    "lev_mas": "11+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/618ebb681eb66c2d.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1782957600000,
+      "lev_adv": 1782957600000,
+      "lev_exp": 1782957600000,
+      "lev_mas": 1782957600000
+    },
+    "added_at": 1782957600000
+  },
+  {
     "id": "2958",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -771,6 +507,30 @@
     "added_at": 1775008800000
   },
   {
+    "id": "3007",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "明日の私に幸あれ",
+    "reading": "アシタノワタシニサチアレ",
+    "artist": "ナナヲアカリ",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/0293502f7cf9af2d.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1782957600000,
+      "lev_adv": 1782957600000,
+      "lev_exp": 1782957600000,
+      "lev_mas": 1782957600000
+    },
+    "added_at": 1782957600000
+  },
+  {
     "id": "3003",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -780,7 +540,7 @@
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "9",
-    "lev_mas": "12",
+    "lev_mas": "11+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -790,7 +550,7 @@
       "lev_bas": 1769047200000,
       "lev_adv": 1769047200000,
       "lev_exp": 1769047200000,
-      "lev_mas": 1769047200000
+      "lev_mas": 1796868000000
     },
     "added_at": 1769047200000
   },
@@ -940,52 +700,28 @@
     "added_at": 1750298400000
   },
   {
-    "id": "2618",
+    "id": "3006",
     "catname": "POPS & ANIME",
     "newflag": "0",
-    "title": "ReCoda",
-    "reading": "RECODA",
-    "artist": "TRUE「響け！ユーフォニアム３」",
+    "title": "Bling-Bang-Bang-Born",
+    "reading": "BLINGBANGBANGBORN",
+    "artist": "covered by 光吉猛修",
     "lev_bas": "2",
-    "lev_adv": "6",
-    "lev_exp": "8+",
-    "lev_mas": "12",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "13",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
-    "image": "images/jpn/5b6356563af4005e.jpg",
+    "image": "images/jpn/8923c7b04e976a54.jpg",
     "world_end": [],
     "level_updated_at": {
-      "lev_bas": 1722477600000,
-      "lev_adv": 1722477600000,
-      "lev_exp": 1722477600000,
-      "lev_mas": 1722477600000
+      "lev_bas": 1782957600000,
+      "lev_adv": 1782957600000,
+      "lev_exp": 1782957600000,
+      "lev_mas": 1782957600000
     },
-    "added_at": 1722477600000
-  },
-  {
-    "id": "2675",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "トゥッティ！",
-    "reading": "トウツテイ",
-    "artist": "北宇治カルテット [黄前久美子 (CV.黒沢ともよ)、加藤葉月 (CV.朝井彩加)、川島緑輝 (CV.豊田萌絵)、高坂麗奈 (CV.安済知佳)]「響け！ユーフォニアム」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9+",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/2d4fcdec9e2ee004.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1722477600000,
-      "lev_adv": 1722477600000,
-      "lev_exp": 1722477600000,
-      "lev_mas": 1722477600000
-    },
-    "added_at": 1722477600000
+    "added_at": 1782957600000
   },
   {
     "id": "2653",
@@ -1010,126 +746,6 @@
       "lev_mas": 1731549600000
     },
     "added_at": 1731549600000
-  },
-  {
-    "id": "2497",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "アイデン貞貞メルトダウン",
-    "reading": "アイテンテイテイメルトタウン",
-    "artist": "えなこ feat. P丸様。「お兄ちゃんはおしまい！」",
-    "lev_bas": "3",
-    "lev_adv": "5",
-    "lev_exp": "9+",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/9db02942734bd7a7.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1706148000000,
-      "lev_adv": 1706148000000,
-      "lev_exp": 1706148000000,
-      "lev_mas": 1706148000000
-    },
-    "added_at": 1706148000000
-  },
-  {
-    "id": "2498",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "ひめごと＊クライシスターズ",
-    "reading": "ヒメコトクライシスタウス",
-    "artist": "ONIMAI SISTERS（高野麻里佳・石原夏織・金元寿子・津田美波）「お兄ちゃんはおしまい！」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9+",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/95cceb2d69e05cd0.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1706148000000,
-      "lev_adv": 1706148000000,
-      "lev_exp": 1706148000000,
-      "lev_mas": 1706148000000
-    },
-    "added_at": 1706148000000
-  },
-  {
-    "id": "2585",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "カオスが極まる",
-    "reading": "カオスカキワマル",
-    "artist": "UNISON SQUARE GARDEN「ブルーロック」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "13+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b77408768afa58d4.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1718848800000,
-      "lev_adv": 1718848800000,
-      "lev_exp": 1718848800000,
-      "lev_mas": 1718848800000
-    },
-    "added_at": 1718848800000
-  },
-  {
-    "id": "2492",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "トウキョウ・シャンディ・ランデヴ feat. 花譜, ツミキ",
-    "reading": "トウキヨウシヤンテイランテウ",
-    "artist": "MAISONdes",
-    "lev_bas": "2",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/9159db0de6b0c305.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1702519200000,
-      "lev_adv": 1702519200000,
-      "lev_exp": 1702519200000,
-      "lev_mas": 1702519200000
-    },
-    "added_at": 1702519200000
-  },
-  {
-    "id": "2490",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "ALIVE",
-    "reading": "ALIVE",
-    "artist": "ClariS「リコリス・リコイル」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b7ec25d973052f3c.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1702519200000,
-      "lev_adv": 1702519200000,
-      "lev_exp": 1702519200000,
-      "lev_mas": 1702519200000
-    },
-    "added_at": 1702519200000
   },
   {
     "id": "2172",
@@ -1396,30 +1012,6 @@
     "added_at": 1510192800000
   },
   {
-    "id": "2504",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "とまどい→レシピ",
-    "reading": "トマトイレシヒ",
-    "artist": "みかくにんぐッ！「未確認で進行形」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "8",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/38f77941c4eb6fc7.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1715220000000,
-      "lev_adv": 1715220000000,
-      "lev_exp": 1715220000000,
-      "lev_mas": 1715220000000
-    },
-    "added_at": 1715220000000
-  },
-  {
     "id": "244",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -1467,30 +1059,6 @@
       "lev_mas": 1663207200000
     },
     "added_at": 1663207200000
-  },
-  {
-    "id": "2495",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "STORM",
-    "reading": "STORM",
-    "artist": "JAM Project featuring 水木一郎、影山ヒロノブ",
-    "lev_bas": "2",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "12",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/9d4b0ac6f5244d48.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1702519200000,
-      "lev_adv": 1702519200000,
-      "lev_exp": 1702519200000,
-      "lev_mas": 1702519200000
-    },
-    "added_at": 1702519200000
   },
   {
     "id": "2806",
@@ -1660,6 +1228,30 @@
       "lev_mas": 1628128800000
     },
     "added_at": 1628128800000
+  },
+  {
+    "id": "3088",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "愛♡スクリ～ム！",
+    "reading": "アイスクリウム",
+    "artist": "AiScReam[黒澤ルビィ(CV.降幡 愛)、上原歩夢(CV.大西亜玖璃)、若菜四季(CV.大熊和奏)]",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9+",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/746be3b1dd293756.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1782957600000,
+      "lev_adv": 1782957600000,
+      "lev_exp": 1782957600000,
+      "lev_mas": 1782957600000
+    },
+    "added_at": 1782957600000
   },
   {
     "id": "2920",
@@ -2048,54 +1640,6 @@
     "added_at": 1558576800000
   },
   {
-    "id": "560",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "未来イマジネーション！",
-    "reading": "ミライイマシネウシヨン",
-    "artist": "SPRiNGS「温泉むすめ」",
-    "lev_bas": "3",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/9018fbf8969ec5c1.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1522893600000,
-      "lev_adv": 1522893600000,
-      "lev_exp": 1522893600000,
-      "lev_mas": 1522893600000
-    },
-    "added_at": 1522893600000
-  },
-  {
-    "id": "561",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "純情-SAKURA-",
-    "reading": "シユンシヨウSAKURA",
-    "artist": "SPRiNGS「温泉むすめ」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9+",
-    "lev_mas": "13+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/eff4f213a2328a1f.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1522893600000,
-      "lev_adv": 1522893600000,
-      "lev_exp": 1522893600000,
-      "lev_mas": 1522893600000
-    },
-    "added_at": 1522893600000
-  },
-  {
     "id": "562",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -2345,7 +1889,7 @@
     "lev_bas": "3",
     "lev_adv": "5",
     "lev_exp": "8+",
-    "lev_mas": "12",
+    "lev_mas": "12+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -2355,7 +1899,7 @@
       "lev_bas": 1781143200000,
       "lev_adv": 1781143200000,
       "lev_exp": 1781143200000,
-      "lev_mas": 1781143200000
+      "lev_mas": 1796868000000
     },
     "added_at": 1781143200000
   },
@@ -2772,54 +2316,6 @@
     "added_at": 1752631200000
   },
   {
-    "id": "2542",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Burn it All",
-    "reading": "BURNITALL",
-    "artist": "Cosmograph「勝利の女神：NIKKE」",
-    "lev_bas": "3",
-    "lev_adv": "7",
-    "lev_exp": "12",
-    "lev_mas": "14+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b98972fbfd78a11d.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1712800800000,
-      "lev_adv": 1712800800000,
-      "lev_exp": 1712800800000,
-      "lev_mas": 1712800800000
-    },
-    "added_at": 1712800800000
-  },
-  {
-    "id": "2543",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Stronghold LandEater",
-    "reading": "STRONGHOLDLANDEATER",
-    "artist": "Cosmograph「勝利の女神：NIKKE」",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "11",
-    "lev_mas": "13+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b5af61d989302ad5.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1712800800000,
-      "lev_adv": 1712800800000,
-      "lev_exp": 1712800800000,
-      "lev_mas": 1712800800000
-    },
-    "added_at": 1712800800000
-  },
-  {
     "id": "2816",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -2893,6 +2389,54 @@
     "added_at": 1752631200000
   },
   {
+    "id": "3041",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Glitch Street",
+    "reading": "GLITCHSTREET",
+    "artist": "KARUT「ブルーアーカイブ -Blue Archive-」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "12",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/b867b55593a36114.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1785981600000,
+      "lev_adv": 1785981600000,
+      "lev_exp": 1785981600000,
+      "lev_mas": 1785981600000
+    },
+    "added_at": 1785981600000
+  },
+  {
+    "id": "3042",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Bunny Bunny Carrot Carrot",
+    "reading": "BUNNYBUNNYCARROTCARROT",
+    "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10+",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/917f92079061817f.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1785981600000,
+      "lev_adv": 1785981600000,
+      "lev_exp": 1785981600000,
+      "lev_mas": 1785981600000
+    },
+    "added_at": 1785981600000
+  },
+  {
     "id": "2308",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -2915,6 +2459,78 @@
       "lev_mas": 1671674400000
     },
     "added_at": 1671674400000
+  },
+  {
+    "id": "3086",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Colossus",
+    "reading": "COLOSSUS",
+    "artist": "加藤 浩義（ノイジークローク）",
+    "lev_bas": "2",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/cea4a5cb576a26d7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1789610400000,
+      "lev_adv": 1789610400000,
+      "lev_exp": 1789610400000,
+      "lev_mas": 1789610400000
+    },
+    "added_at": 1789610400000
+  },
+  {
+    "id": "3057",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "Your Reality (Kenji Mizuno Remix)",
+    "reading": "YOURREALITYKENJIMIZUNOREMIX",
+    "artist": "Dan Salvato／水野健治",
+    "lev_bas": "2",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/140d3c0253db6498.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1790301600000,
+      "lev_adv": 1790301600000,
+      "lev_exp": 1790301600000,
+      "lev_mas": 1790301600000
+    },
+    "added_at": 1790301600000
+  },
+  {
+    "id": "3058",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "LaVI-Bavellabion",
+    "reading": "LAVIBAVELLABION",
+    "artist": "三木谷奈々 SLAVE.V-V-R",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9+",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/1c4aa68762d08b13.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1790301600000,
+      "lev_adv": 1790301600000,
+      "lev_exp": 1790301600000,
+      "lev_mas": 1790301600000
+    },
+    "added_at": 1790301600000
   },
   {
     "id": "2388",
@@ -3061,6 +2677,54 @@
     "added_at": 1709776800000
   },
   {
+    "id": "3065",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "P-KATSU",
+    "reading": "PKATSU",
+    "artist": "P丸様。",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/3ffbcba18598abf6.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1792634400000,
+      "lev_adv": 1792634400000,
+      "lev_exp": 1792634400000,
+      "lev_mas": 1792634400000
+    },
+    "added_at": 1792634400000
+  },
+  {
+    "id": "3066",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "天天天国地獄国 (feat. ななひら & P丸様。)",
+    "reading": "テンテンテンコクシコクコクFEATナナヒラヒウマルサマ",
+    "artist": "Aiobahn +81",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/d7918752c4fe334c.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1792634400000,
+      "lev_adv": 1792634400000,
+      "lev_exp": 1792634400000,
+      "lev_mas": 1792634400000
+    },
+    "added_at": 1792634400000
+  },
+  {
     "id": "2225",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -3107,6 +2771,30 @@
       "lev_mas": 1727920800000
     },
     "added_at": 1727920800000
+  },
+  {
+    "id": "3032",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "偉大なる悪魔は実は大天使パトラちゃん様なのだ！",
+    "reading": "イタイナルアクマハシツハタイテンシハトラチヤンサマナノタ",
+    "artist": "周防パトラ",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "9+",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/3aae93089e19306d.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1784167200000,
+      "lev_adv": 1784167200000,
+      "lev_exp": 1784167200000,
+      "lev_mas": 1784167200000
+    },
+    "added_at": 1784167200000
   },
   {
     "id": "2677",
@@ -3569,54 +3257,6 @@
     "added_at": 1727920800000
   },
   {
-    "id": "2587",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "美少女無罪♡パイレーツ",
-    "reading": "ヒシヨウシヨムサイハイレウツ",
-    "artist": "宝鐘マリン（ホロライブ）",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9+",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/6d85a62c5e9dcae8.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1718848800000,
-      "lev_adv": 1718848800000,
-      "lev_exp": 1718848800000,
-      "lev_mas": 1718848800000
-    },
-    "added_at": 1718848800000
-  },
-  {
-    "id": "2499",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "Stellar Stellar",
-    "reading": "STELLARSTELLAR",
-    "artist": "星街すいせい（ホロライブ）",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "13+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/b1b2a6153daf67e7.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1706148000000,
-      "lev_adv": 1706148000000,
-      "lev_exp": 1706148000000,
-      "lev_mas": 1706148000000
-    },
-    "added_at": 1706148000000
-  },
-  {
     "id": "2446",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -3689,6 +3329,30 @@
     "added_at": 1614823200000
   },
   {
+    "id": "3031",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
+    "title": "シャオシャオ蘭々♪",
+    "reading": "シヤオシヤオランラン",
+    "artist": "いずれ菖蒲か杜若",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/22e49ceacc2f334c.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1784167200000,
+      "lev_adv": 1784167200000,
+      "lev_exp": 1784167200000,
+      "lev_mas": 1784167200000
+    },
+    "added_at": 1784167200000
+  },
+  {
     "id": "2900",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -3759,30 +3423,6 @@
       "lev_mas": 1737597600000
     },
     "added_at": 1737597600000
-  },
-  {
-    "id": "2496",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "さくゆいたいそう",
-    "reading": "サクユイタイソウ",
-    "artist": "さくゆい",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9+",
-    "lev_mas": "11+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/da2cdaccbcc16009.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1703124000000,
-      "lev_adv": 1703124000000,
-      "lev_exp": 1703124000000,
-      "lev_mas": 1703124000000
-    },
-    "added_at": 1703124000000
   },
   {
     "id": "2253",
@@ -3927,6 +3567,102 @@
       "lev_mas": 1642644000000
     },
     "added_at": 1642644000000
+  },
+  {
+    "id": "3187",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "メルト CPK! Remix (かぐや ver.)",
+    "reading": "メルトCPKREMIX",
+    "artist": "ryo (supercell), かぐや (cv.夏吉ゆうこ)",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9+",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/601b32e2a5c1947a.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3102",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "いますぐ輪廻",
+    "reading": "イマスクリンネ",
+    "artist": "なきそ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10+",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/8b925b2224127b9a.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3103",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "バゥムクゥヘン・エンドロゥル",
+    "reading": "ハウムクウヘンエントロウル",
+    "artist": "雨良 Amala",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9+",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/413ed50579b517bc.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3104",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "愛言葉V",
+    "reading": "アイコトハV",
+    "artist": "DECO*27",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "9",
+    "lev_mas": "12+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/c0a47889ba5a72df.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
   },
   {
     "id": "3052",
@@ -4131,7 +3867,7 @@
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "10",
-    "lev_mas": "12+",
+    "lev_mas": "13",
     "lev_ult": "14",
     "we_kanji": "",
     "we_star": "",
@@ -4141,7 +3877,7 @@
       "lev_bas": 1782957600000,
       "lev_adv": 1782957600000,
       "lev_exp": 1782957600000,
-      "lev_mas": 1782957600000,
+      "lev_mas": 1796868000000,
       "lev_ult": 1782957600000
     },
     "added_at": 1782957600000
@@ -5664,30 +5400,6 @@
     "added_at": 1720058400000
   },
   {
-    "id": "2611",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "匿名M",
-    "reading": "トクメイM",
-    "artist": "ピノキオピー",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "8+",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/64720792e35377e7.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1720058400000,
-      "lev_adv": 1720058400000,
-      "lev_exp": 1720058400000,
-      "lev_mas": 1720058400000
-    },
-    "added_at": 1720058400000
-  },
-  {
     "id": "2589",
     "catname": "niconico",
     "newflag": "0",
@@ -6022,30 +5734,6 @@
       "lev_mas": 1704938400000
     },
     "added_at": 1704938400000
-  },
-  {
-    "id": "2508",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "リレイアウター",
-    "reading": "リレイアウタウ",
-    "artist": "稲葉曇",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
-    "lev_mas": "13+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/e6ff48a21f6f9dea.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1703124000000,
-      "lev_adv": 1703124000000,
-      "lev_exp": 1703124000000,
-      "lev_mas": 1703124000000
-    },
-    "added_at": 1703124000000
   },
   {
     "id": "2509",
@@ -7350,7 +7038,7 @@
     "newflag": "0",
     "title": "帝国少女",
     "reading": "テイコクシヨウシヨ",
-    "artist": "R Sound Design ",
+    "artist": "R Sound Design",
     "lev_bas": "2",
     "lev_adv": "4",
     "lev_exp": "9",
@@ -8104,30 +7792,6 @@
     "we_kanji": "",
     "we_star": "",
     "image": "images/jpn/21ed45424ad5f84e.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1611194400000,
-      "lev_adv": 1611194400000,
-      "lev_exp": 1611194400000,
-      "lev_mas": 1611194400000
-    },
-    "added_at": 1611194400000
-  },
-  {
-    "id": "1007",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "ベノム",
-    "reading": "ヘノム",
-    "artist": "かいりきベア",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "9",
-    "lev_mas": "12+",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/04e93a25ca5b2e8f.jpg",
     "world_end": [],
     "level_updated_at": {
       "lev_bas": 1611194400000,
@@ -9269,30 +8933,6 @@
     "added_at": 1533780000000
   },
   {
-    "id": "515",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "ヒビカセ",
-    "reading": "ヒヒカセ",
-    "artist": "GigaReol",
-    "lev_bas": "3",
-    "lev_adv": "5",
-    "lev_exp": "9",
-    "lev_mas": "13",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/a64212b7df88bddd.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1533780000000,
-      "lev_adv": 1533780000000,
-      "lev_exp": 1533780000000,
-      "lev_mas": 1533780000000
-    },
-    "added_at": 1533780000000
-  },
-  {
     "id": "594",
     "catname": "niconico",
     "newflag": "0",
@@ -9379,30 +9019,6 @@
     "we_kanji": "",
     "we_star": "",
     "image": "images/jpn/f90f38d6d60902f4.jpg",
-    "world_end": [],
-    "level_updated_at": {
-      "lev_bas": 1530756000000,
-      "lev_adv": 1530756000000,
-      "lev_exp": 1530756000000,
-      "lev_mas": 1530756000000
-    },
-    "added_at": 1530756000000
-  },
-  {
-    "id": "595",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "頓珍漢の宴",
-    "reading": "トンチンカンノエン",
-    "artist": "ピノキオピー",
-    "lev_bas": "3",
-    "lev_adv": "6",
-    "lev_exp": "10",
-    "lev_mas": "14",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/ead0c860ee74d442.jpg",
     "world_end": [],
     "level_updated_at": {
       "lev_bas": 1530756000000,
@@ -10648,7 +10264,7 @@
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "8",
-    "lev_mas": "11+",
+    "lev_mas": "12",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -10658,7 +10274,7 @@
       "lev_bas": 1473300000000,
       "lev_adv": 1473300000000,
       "lev_exp": 1473300000000,
-      "lev_mas": 1473300000000
+      "lev_mas": 1796868000000
     },
     "added_at": 1473300000000
   },
@@ -11422,7 +11038,7 @@
     "lev_bas": "3",
     "lev_adv": "5",
     "lev_exp": "9+",
-    "lev_mas": "13",
+    "lev_mas": "13+",
     "lev_ult": "14",
     "we_kanji": "",
     "we_star": "",
@@ -11432,7 +11048,7 @@
       "lev_bas": 1437012000000,
       "lev_adv": 1437012000000,
       "lev_exp": 1437012000000,
-      "lev_mas": 1437012000000,
+      "lev_mas": 1796868000000,
       "lev_ult": 1635991200000
     },
     "added_at": 1437012000000
@@ -11683,6 +11299,30 @@
       "lev_ult": 1665626400000
     },
     "added_at": 1437012000000
+  },
+  {
+    "id": "3105",
+    "catname": "東方Project",
+    "newflag": "1",
+    "title": "CENSORED!!",
+    "reading": "CENSORED",
+    "artist": "t+pazolite",
+    "lev_bas": "3",
+    "lev_adv": "7+",
+    "lev_exp": "11+",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/20e622b5483f5d05.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
   },
   {
     "id": "3067",
@@ -12242,7 +11882,7 @@
     "newflag": "0",
     "title": "幻想症候群",
     "reading": "ケンソウシントロウム",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "9",
@@ -13130,7 +12770,7 @@
     "newflag": "0",
     "title": "ポーカーフェイス",
     "reading": "ホウカウフエイス",
-    "artist": "少女フラクタル",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:HiZuMi、奥山ナマリ)",
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "9+",
@@ -14333,7 +13973,7 @@
     "newflag": "0",
     "title": "色は匂へど散りぬるを",
     "reading": "イロハニオヘトチリヌルヲ",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "8+",
@@ -14501,7 +14141,7 @@
     "newflag": "0",
     "title": "華鳥風月",
     "reading": "カチヨウフウケツ",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "8+",
@@ -14790,7 +14430,7 @@
     "newflag": "0",
     "title": "泡沫、哀のまほろば",
     "reading": "ウタカタアイノマホロハ",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
     "lev_bas": "3",
     "lev_adv": "5",
     "lev_exp": "8",
@@ -15031,7 +14671,7 @@
     "newflag": "0",
     "title": "月に叢雲華に風",
     "reading": "ツキニムラクモハナニカセ",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
     "lev_bas": "3",
     "lev_adv": "5",
     "lev_exp": "8",
@@ -15155,7 +14795,7 @@
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "9+",
-    "lev_mas": "13+",
+    "lev_mas": "14",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -15165,7 +14805,7 @@
       "lev_bas": 1464228000000,
       "lev_adv": 1464228000000,
       "lev_exp": 1464228000000,
-      "lev_mas": 1464228000000
+      "lev_mas": 1796868000000
     },
     "added_at": 1464228000000
   },
@@ -16219,7 +15859,7 @@
     "lev_bas": "3",
     "lev_adv": "7",
     "lev_exp": "12+",
-    "lev_mas": "14+",
+    "lev_mas": "14",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -16229,7 +15869,7 @@
       "lev_bas": 1776909600000,
       "lev_adv": 1776909600000,
       "lev_exp": 1776909600000,
-      "lev_mas": 1776909600000
+      "lev_mas": 1796868000000
     },
     "added_at": 1776909600000
   },
@@ -16507,7 +16147,7 @@
     "lev_bas": "4",
     "lev_adv": "8+",
     "lev_exp": "13",
-    "lev_mas": "14+",
+    "lev_mas": "15",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -16517,7 +16157,7 @@
       "lev_bas": 1669255200000,
       "lev_adv": 1669255200000,
       "lev_exp": 1669255200000,
-      "lev_mas": 1669255200000
+      "lev_mas": 1796868000000
     },
     "added_at": 1669255200000
   },
@@ -16651,7 +16291,7 @@
     "lev_bas": "4",
     "lev_adv": "8+",
     "lev_exp": "13",
-    "lev_mas": "14+",
+    "lev_mas": "15",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -16661,7 +16301,7 @@
       "lev_bas": 1776909600000,
       "lev_adv": 1776909600000,
       "lev_exp": 1776909600000,
-      "lev_mas": 1776909600000
+      "lev_mas": 1796868000000
     },
     "added_at": 1776909600000
   },
@@ -17918,6 +17558,78 @@
     "added_at": 1782957600000
   },
   {
+    "id": "3188",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "Triumph & Regret",
+    "reading": "TRIUMPHREGRET",
+    "artist": "typeMARS",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "11+",
+    "lev_mas": "15",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/4edc7351df06a43c.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3106",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "終の舞姫",
+    "reading": "ツイノマイヒメ",
+    "artist": "Se-U-Ra",
+    "lev_bas": "4",
+    "lev_adv": "7+",
+    "lev_exp": "13",
+    "lev_mas": "15",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/40281e8c1c17a86c.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3107",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "It Go",
+    "reading": "ITGO",
+    "artist": "answearingmachine",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "13",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/84abc7f9479597f4.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
     "id": "2533",
     "catname": "VARIETY",
     "newflag": "0",
@@ -18182,6 +17894,102 @@
     "added_at": 1723082400000
   },
   {
+    "id": "3119",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "サイクルヒット",
+    "reading": "サイクルヒツト",
+    "artist": "葛西ハーコーズ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "11+",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/a064bf850ece4055.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3120",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "Avenue",
+    "reading": "AVENUE",
+    "artist": "aran",
+    "lev_bas": "2",
+    "lev_adv": "5",
+    "lev_exp": "10+",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/f204147b6f3029a7.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3121",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "Riot in the System feat. 社築",
+    "reading": "RIOTINTHESYSTEMFEATヤシロキスク",
+    "artist": "Laur & Massive New Krew",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "11",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/fb363bfb34af3912.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3122",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "Sequence Breaker",
+    "reading": "SEQUENCEBREAKER",
+    "artist": "Kobaryo feat. Shinonome Interface",
+    "lev_bas": "4",
+    "lev_adv": "7+",
+    "lev_exp": "12",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/407a637fbb748440.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
     "id": "2536",
     "catname": "VARIETY",
     "newflag": "0",
@@ -18402,12 +18210,12 @@
     "catname": "VARIETY",
     "newflag": "0",
     "title": "Imprinting",
-    "reading": "IMRINTING",
+    "reading": "IMPRINTING",
     "artist": "Sakuzyo",
     "lev_bas": "3",
     "lev_adv": "8",
     "lev_exp": "12+",
-    "lev_mas": "14",
+    "lev_mas": "14+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -18417,7 +18225,7 @@
       "lev_bas": 1779933600000,
       "lev_adv": 1779933600000,
       "lev_exp": 1779933600000,
-      "lev_mas": 1779933600000
+      "lev_mas": 1796868000000
     },
     "added_at": 1779933600000
   },
@@ -18804,6 +18612,30 @@
       "lev_mas": 1782957600000
     },
     "added_at": 1782957600000
+  },
+  {
+    "id": "3096",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "QUATTUORUX",
+    "reading": "QUATTUORUX",
+    "artist": "打打だいず Vs. Tanchiky Vs. からめる",
+    "lev_bas": "4",
+    "lev_adv": "8",
+    "lev_exp": "12+",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/d3da5bd4d8f17a68.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
   },
   {
     "id": "2353",
@@ -20114,7 +19946,7 @@
     "artist": "orangentle",
     "lev_bas": "5",
     "lev_adv": "8",
-    "lev_exp": "12+",
+    "lev_exp": "13",
     "lev_mas": "15",
     "lev_ult": "",
     "we_kanji": "",
@@ -20124,7 +19956,7 @@
     "level_updated_at": {
       "lev_bas": 1443060000000,
       "lev_adv": 1443060000000,
-      "lev_exp": 1443060000000,
+      "lev_exp": 1796868000000,
       "lev_mas": 1443060000000
     },
     "added_at": 1443060000000
@@ -20138,7 +19970,7 @@
     "artist": "Grand Thaw / Rigel Theatre",
     "lev_bas": "3",
     "lev_adv": "6",
-    "lev_exp": "9+",
+    "lev_exp": "11",
     "lev_mas": "14",
     "lev_ult": "",
     "we_kanji": "",
@@ -20148,7 +19980,7 @@
     "level_updated_at": {
       "lev_bas": 1445479200000,
       "lev_adv": 1445479200000,
-      "lev_exp": 1445479200000,
+      "lev_exp": 1796868000000,
       "lev_mas": 1445479200000
     },
     "added_at": 1445479200000
@@ -20939,7 +20771,7 @@
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "9",
-    "lev_mas": "13",
+    "lev_mas": "13+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -20949,7 +20781,7 @@
       "lev_bas": 1527127200000,
       "lev_adv": 1527127200000,
       "lev_exp": 1527127200000,
-      "lev_mas": 1527127200000
+      "lev_mas": 1796868000000
     },
     "added_at": 1527127200000
   },
@@ -22453,7 +22285,7 @@
     "lev_bas": "3",
     "lev_adv": "7+",
     "lev_exp": "13+",
-    "lev_mas": "15",
+    "lev_mas": "14+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -22463,7 +22295,7 @@
       "lev_bas": 1785981600000,
       "lev_adv": 1785981600000,
       "lev_exp": 1785981600000,
-      "lev_mas": 1785981600000
+      "lev_mas": 1796868000000
     },
     "added_at": 1785981600000
   },
@@ -22490,6 +22322,54 @@
       "lev_mas": 1795658400000
     },
     "added_at": 1795658400000
+  },
+  {
+    "id": "3108",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "浮世絵横丁",
+    "reading": "ウキヨエヨコチヨウ",
+    "artist": "魔界都市ニイガタ（黄泉路テヂーモ×dawn-system×かゆき）",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "12+",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/4365fc520d73aab0.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3131",
+    "catname": "VARIETY",
+    "newflag": "1",
+    "title": "furioso melodia",
+    "reading": "FURIOSOMELODIA",
+    "artist": "witch's slave",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "11+",
+    "lev_mas": "15",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/899a0ae2824e22c0.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
   },
   {
     "id": "3022",
@@ -25674,8 +25554,8 @@
     "artist": "sasakure.UK",
     "lev_bas": "5",
     "lev_adv": "7+",
-    "lev_exp": "13",
-    "lev_mas": "14+",
+    "lev_exp": "13+",
+    "lev_mas": "15",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -25684,8 +25564,8 @@
     "level_updated_at": {
       "lev_bas": 1639620000000,
       "lev_adv": 1639620000000,
-      "lev_exp": 1639620000000,
-      "lev_mas": 1639620000000
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
     },
     "added_at": 1639620000000
   },
@@ -26035,7 +25915,7 @@
     "lev_bas": "5",
     "lev_adv": "9+",
     "lev_exp": "12",
-    "lev_mas": "14",
+    "lev_mas": "14+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -26045,7 +25925,7 @@
       "lev_bas": 1680314400000,
       "lev_adv": 1680314400000,
       "lev_exp": 1680314400000,
-      "lev_mas": 1680314400000
+      "lev_mas": 1796868000000
     },
     "added_at": 1680314400000
   },
@@ -26103,10 +25983,10 @@
     "newflag": "0",
     "title": "MAXRAGE",
     "reading": "MAXRAGE",
-    "artist": "EBIMAYO ",
+    "artist": "EBIMAYO",
     "lev_bas": "4",
     "lev_adv": "9",
-    "lev_exp": "12",
+    "lev_exp": "12+",
     "lev_mas": "14",
     "lev_ult": "",
     "we_kanji": "",
@@ -26116,7 +25996,7 @@
     "level_updated_at": {
       "lev_bas": 1682474400000,
       "lev_adv": 1682474400000,
-      "lev_exp": 1682474400000,
+      "lev_exp": 1796868000000,
       "lev_mas": 1682474400000
     },
     "added_at": 1682474400000
@@ -26842,6 +26722,30 @@
     "added_at": 1781748000000
   },
   {
+    "id": "3097",
+    "catname": "ゲキマイ",
+    "newflag": "1",
+    "title": "OTOGEMA",
+    "reading": "OTOGEMA",
+    "artist": "ビートまりお",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/00bc31d9dc03ec80.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
     "id": "3020",
     "catname": "ゲキマイ",
     "newflag": "0",
@@ -26850,7 +26754,7 @@
     "artist": "siqlo",
     "lev_bas": "4",
     "lev_adv": "8",
-    "lev_exp": "13",
+    "lev_exp": "13+",
     "lev_mas": "14+",
     "lev_ult": "",
     "we_kanji": "",
@@ -26860,7 +26764,7 @@
     "level_updated_at": {
       "lev_bas": 1782957600000,
       "lev_adv": 1782957600000,
-      "lev_exp": 1782957600000,
+      "lev_exp": 1796868000000,
       "lev_mas": 1782957600000
     },
     "added_at": 1782957600000
@@ -26868,7 +26772,7 @@
   {
     "id": "3080",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "The Cursed Doll",
     "reading": "THECURSEDDOLL",
     "artist": "清風明月（Drop×葉月ゆら）",
@@ -26892,7 +26796,7 @@
   {
     "id": "3081",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "oboro",
     "reading": "OBORO",
     "artist": "ヒゲドライバー",
@@ -26948,7 +26852,7 @@
     "lev_adv": "7",
     "lev_exp": "9+",
     "lev_mas": "13",
-    "lev_ult": "14",
+    "lev_ult": "14+",
     "we_kanji": "",
     "we_star": "",
     "image": "images/jpn/ee332e6fa86661fd.jpg",
@@ -26958,7 +26862,7 @@
       "lev_adv": 1437012000000,
       "lev_exp": 1437012000000,
       "lev_mas": 1437012000000,
-      "lev_ult": 1718848800000
+      "lev_ult": 1796868000000
     },
     "added_at": 1437012000000
   },
@@ -26972,7 +26876,7 @@
     "lev_bas": "3",
     "lev_adv": "6",
     "lev_exp": "9+",
-    "lev_mas": "11+",
+    "lev_mas": "12",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -26982,7 +26886,7 @@
       "lev_bas": 1450317600000,
       "lev_adv": 1450317600000,
       "lev_exp": 1450317600000,
-      "lev_mas": 1450317600000
+      "lev_mas": 1796868000000
     },
     "added_at": 1450317600000
   },
@@ -27638,7 +27542,7 @@
   {
     "id": "3084",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Earthly Light",
     "reading": "EARTHLYLIGHT",
     "artist": "曲：ヘリP／歌：Trium Tone＆⊿TRiEDGE",
@@ -28118,7 +28022,7 @@
   {
     "id": "3082",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Glitter-Glitter",
     "reading": "GLITTERGLITTER",
     "artist": "曲：睦月周平／歌：星咲 あかり(CV：赤尾 ひかる)",
@@ -29822,7 +29726,7 @@
   {
     "id": "3083",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Zitronectar",
     "reading": "ZITRONECTAR",
     "artist": "Reku Mochizuki",
@@ -32318,7 +32222,7 @@
     "newflag": "0",
     "title": "哀しみ集め",
     "reading": "カナシミアツメ",
-    "artist": "幽閉サテライト",
+    "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:金森ゆう、HiZuMi)",
     "lev_bas": "2",
     "lev_adv": "5",
     "lev_exp": "9",
@@ -33429,7 +33333,7 @@
     "lev_bas": "3",
     "lev_adv": "7",
     "lev_exp": "9+",
-    "lev_mas": "13",
+    "lev_mas": "13+",
     "lev_ult": "",
     "we_kanji": "",
     "we_star": "",
@@ -33439,7 +33343,7 @@
       "lev_bas": 1541642400000,
       "lev_adv": 1541642400000,
       "lev_exp": 1541642400000,
-      "lev_mas": 1541642400000
+      "lev_mas": 1796868000000
     },
     "added_at": 1541642400000
   },
@@ -41177,6 +41081,228 @@
     "added_at": 1795658400000
   },
   {
+    "id": "3109",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "薄明アーカイブ",
+    "reading": "ハクメイアウカイフ",
+    "artist": "雪乃イト feat. ツルシマアンナ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/6c5bccf913f502f1.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3110",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "冥王",
+    "reading": "メイオウ",
+    "artist": "d.j.ァネイロ feat.モリスレイ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "11",
+    "lev_mas": "15",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/2f2e2fcf6facb26e.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3111",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "メイクアップ♡マイえんじぇる！",
+    "reading": "メイクアツフマイエンシエル",
+    "artist": "ハム feat.すずしろ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/0343bfe32849fafe.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3112",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "cryonova",
+    "reading": "CRYONOVA",
+    "artist": "crayvxn",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "11",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9d95928326cc33bc.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3195",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "RiZiNG ENERZY -Overclock-",
+    "reading": "RIZINGENERZYOVERCLOCK",
+    "artist": "Reku Mochizuki",
+    "lev_bas": "4",
+    "lev_adv": "9+",
+    "lev_exp": "13+",
+    "lev_mas": "15",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/7dcf490661de1c53.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "3114",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "十万年の孤独",
+    "reading": "シユウマンネンノコトク",
+    "artist": "tokiwa feat.Es",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "14+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/ab6fc75f9294bdd6.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1796868000000,
+      "lev_adv": 1796868000000,
+      "lev_exp": 1796868000000,
+      "lev_mas": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "8336",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "ウニ",
+    "reading": "ウニ",
+    "artist": "Adeliae",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/139bfd84b9b3e336.jpg",
+    "world_end": [
+      {
+        "kanji": "避",
+        "star": "5"
+      }
+    ],
+    "level_updated_at": {
+      "we:避|5": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "8337",
+    "catname": "POPS & ANIME",
+    "newflag": "1",
+    "title": "ハイファイ☆デイズ",
+    "reading": "ハイフアイテイス",
+    "artist": "佐々木千枝、櫻井桃華、市原仁奈、龍崎薫、赤城みりあ「アイドルマスター シンデレラガールズ」",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/9bbb24200cc6905e.jpg",
+    "world_end": [
+      {
+        "kanji": "跳",
+        "star": "3"
+      }
+    ],
+    "level_updated_at": {
+      "we:跳|3": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
+    "id": "8338",
+    "catname": "ORIGINAL",
+    "newflag": "1",
+    "title": "玩具狂奏曲 -終焉-",
+    "reading": "カンクキヨウソウキヨクシユウエン",
+    "artist": "きくお",
+    "lev_bas": "",
+    "lev_adv": "",
+    "lev_exp": "",
+    "lev_mas": "",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/420240a0b6b60fee.jpg",
+    "world_end": [
+      {
+        "kanji": "蔵",
+        "star": "9"
+      }
+    ],
+    "level_updated_at": {
+      "we:蔵|9": 1796868000000
+    },
+    "added_at": 1796868000000
+  },
+  {
     "id": "8333",
     "catname": "ゲキマイ",
     "newflag": "0",
@@ -41645,32 +41771,6 @@
     "added_at": 1765418400000
   },
   {
-    "id": "8311",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "可愛くてごめん",
-    "reading": "カワイクテコメン",
-    "artist": "HoneyWorks feat. ちゅーたん(CV:早見沙織)",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/35e7324e46b3a22a.jpg",
-    "world_end": [
-      {
-        "kanji": "狂",
-        "star": "5"
-      }
-    ],
-    "level_updated_at": {
-      "we:狂|5": 1763604000000
-    },
-    "added_at": 1763604000000
-  },
-  {
     "id": "8312",
     "catname": "VARIETY",
     "newflag": "0",
@@ -41931,110 +42031,6 @@
     "added_at": 1747792800000
   },
   {
-    "id": "8299",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "BRAND NEW STARS!! (ALKALOID ver.)",
-    "reading": "BRANDNEWSTARSALKALOIDVER",
-    "artist": "歌：ALKALOID 作詞：こだまさおり　作曲：桑原聖（Arte Refact）、編曲：脇眞富（Arte Refact）",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/86481b9da6806332.jpg",
-    "world_end": [
-      {
-        "kanji": "招",
-        "star": "9"
-      }
-    ],
-    "level_updated_at": {
-      "we:招|9": 1745460000000
-    },
-    "added_at": 1745460000000
-  },
-  {
-    "id": "8300",
-    "catname": "VARIETY",
-    "newflag": "0",
-    "title": "Blue Noise",
-    "reading": "BLUENOISE",
-    "artist": "from PACA PACA PASSION",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/c63c789ece25b7ce.jpg",
-    "world_end": [
-      {
-        "kanji": "敷",
-        "star": "3"
-      }
-    ],
-    "level_updated_at": {
-      "we:敷|3": 1745460000000
-    },
-    "added_at": 1745460000000
-  },
-  {
-    "id": "8301",
-    "catname": "ORIGINAL",
-    "newflag": "0",
-    "title": "Sunlight Starlight",
-    "reading": "SUNLIGHTSTARLIGHT",
-    "artist": "Palme",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/28c669042470b64d.jpg",
-    "world_end": [
-      {
-        "kanji": "蔵",
-        "star": "7"
-      }
-    ],
-    "level_updated_at": {
-      "we:蔵|7": 1745460000000
-    },
-    "added_at": 1745460000000
-  },
-  {
-    "id": "8295",
-    "catname": "POPS & ANIME",
-    "newflag": "0",
-    "title": "カオスが極まる",
-    "reading": "カオスカキワマル",
-    "artist": "UNISON SQUARE GARDEN「ブルーロック」",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/893eaf6ba8e6f9d8.jpg",
-    "world_end": [
-      {
-        "kanji": "両",
-        "star": "1"
-      }
-    ],
-    "level_updated_at": {
-      "we:両|1": 1740016800000
-    },
-    "added_at": 1740016800000
-  },
-  {
     "id": "8296",
     "catname": "niconico",
     "newflag": "0",
@@ -42109,58 +42105,6 @@
     ],
     "level_updated_at": {
       "we:改|5": 1733968800000
-    },
-    "added_at": 1733968800000
-  },
-  {
-    "id": "8293",
-    "catname": "ゲキマイ",
-    "newflag": "0",
-    "title": "花と、雪と、ドラムンベース。",
-    "reading": "ハナトユキトトラムンヘウス",
-    "artist": "kanone feat. せんざい",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/59c87fe70c1afc2a.jpg",
-    "world_end": [
-      {
-        "kanji": "撃",
-        "star": "7"
-      }
-    ],
-    "level_updated_at": {
-      "we:撃|7": 1733968800000
-    },
-    "added_at": 1733968800000
-  },
-  {
-    "id": "8294",
-    "catname": "イロドリミドリ",
-    "newflag": "0",
-    "title": "Ever green Never end",
-    "reading": "EVERGREENNEVEREND",
-    "artist": "月鈴 白奈(CV:高野 麻里佳)",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/1398c296ce9d34f8.jpg",
-    "world_end": [
-      {
-        "kanji": "翔",
-        "star": "3"
-      }
-    ],
-    "level_updated_at": {
-      "we:翔|3": 1733968800000
     },
     "added_at": 1733968800000
   },
@@ -42503,32 +42447,6 @@
     "added_at": 1642644000000
   },
   {
-    "id": "8227",
-    "catname": "ORIGINAL",
-    "newflag": "0",
-    "title": "Trackless wilderness",
-    "reading": "TRACKLESSWILDERNESS",
-    "artist": "Noah",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/629be924b3383e08.jpg",
-    "world_end": [
-      {
-        "kanji": "狂",
-        "star": "7"
-      }
-    ],
-    "level_updated_at": {
-      "we:狂|7": 1635991200000
-    },
-    "added_at": 1635991200000
-  },
-  {
     "id": "8198",
     "catname": "POPS & ANIME",
     "newflag": "0",
@@ -42553,32 +42471,6 @@
       "we:狂|3": 1611194400000
     },
     "added_at": 1611194400000
-  },
-  {
-    "id": "8185",
-    "catname": "niconico",
-    "newflag": "0",
-    "title": "ロキ",
-    "reading": "ロキ",
-    "artist": "みきとP",
-    "lev_bas": "",
-    "lev_adv": "",
-    "lev_exp": "",
-    "lev_mas": "",
-    "lev_ult": "",
-    "we_kanji": "",
-    "we_star": "",
-    "image": "images/jpn/c954f41a791b9413.jpg",
-    "world_end": [
-      {
-        "kanji": "割",
-        "star": "3"
-      }
-    ],
-    "level_updated_at": {
-      "we:割|3": 1594864800000
-    },
-    "added_at": 1594864800000
   },
   {
     "id": "8166",
