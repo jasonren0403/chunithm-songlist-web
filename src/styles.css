@@ -758,6 +758,15 @@ input {
   gap: 6px;
 }
 
+.detail-difficulties.is-delisted .difficulty-chip,
+.detail-difficulties.is-delisted .world-end-chip {
+  border: 1px dashed var(--text-secondary);
+  background: rgb(150 153 177 / 5%);
+  color: var(--text-secondary);
+  opacity: 0.58;
+  text-decoration: line-through;
+}
+
 .chart-detail-entry {
   display: grid;
   justify-items: center;
@@ -891,6 +900,13 @@ input {
 .availability .el-tag--info {
   border-color: rgb(150 153 177 / 17%);
   background: rgb(150 153 177 / 6%);
+  color: var(--status-info-text);
+}
+
+.availability .el-tag.is-delisted {
+  border-style: dashed;
+  border-color: rgb(150 153 177 / 35%);
+  background: rgb(150 153 177 / 10%);
   color: var(--status-info-text);
 }
 

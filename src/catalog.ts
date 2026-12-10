@@ -56,6 +56,7 @@ export interface Song {
   artist: string
   category: string
   regions: RegionSongs
+  removedRegions: RegionSongs
   regionHistory: Partial<Record<Region, RegionalSongHistory>>
 }
 
@@ -224,6 +225,7 @@ function parseCatalog(
       regions: {
         [region]: regionalSong,
       },
+      removedRegions: {},
       regionHistory: {
         [region]: regionalHistory,
       },
@@ -315,6 +317,10 @@ export async function loadCatalogs(
       const song = songs.get(normalizeTitle(removedSong.title))
       if (!song || song.regions[region]) continue
 
+      song.removedRegions[region] = mergeRegionalSongs(
+        song.removedRegions[region],
+        toRegionalSong(removedSong),
+      )
       song.regionHistory[region] = mergeRegionalHistory(song.regionHistory[region], {
         id: removedSong.id,
         addedAt: removedSong.added_at ?? null,

@@ -12,6 +12,7 @@ import {
   type CatalogLastAddedAt,
   type DifficultyKey,
   type Region,
+  type RegionalSong,
   type Song,
 } from "./catalog"
 
@@ -288,6 +289,14 @@ function hasStandardLevels(song: Song, region: Region): boolean {
   return Object.values(song.regions[region]?.levels ?? {}).some(Boolean)
 }
 
+function getRegionalSong(song: Song, region: Region): RegionalSong | undefined {
+  return song.regions[region] ?? song.removedRegions[region]
+}
+
+function isRegionDelisted(song: Song, region: Region): boolean {
+  return !song.regions[region] && typeof song.regionHistory[region]?.removedAt === "number"
+}
+
 function formatSongAddedAt(timestamp: number): string {
   return new Intl.DateTimeFormat("zh-CN", {
     year: "numeric",
@@ -313,7 +322,13 @@ function formatChartUpdatedAt(timestamp: number | undefined): string {
 
 function regionalStatus(song: Song, region: Region): string {
   if (song.regions[region]) return "收录中"
-  return typeof song.regionHistory[region]?.removedAt === "number" ? "已下架" : "未收录"
+  return isRegionDelisted(song, region) ? "已下架" : "未收录"
+}
+
+function regionalTagType(song: Song, region: Region): "success" | "warning" | "danger" | "info" {
+  if (isRegionDelisted(song, region)) return "info"
+  if (!song.regions[region]) return "info"
+  return region === "JPN" ? "success" : region === "EXP" ? "warning" : "danger"
 }
 
 function hasNeverBeenInRegion(song: Song, region: Region): boolean {
@@ -514,28 +529,31 @@ onUnmounted(() => {
 
               <div class="availability" aria-label="各区服收录状态">
                 <el-tag
-                  :type="song.regions.JPN ? 'success' : 'info'"
+                  :type="regionalTagType(song, 'JPN')"
+                  :class="{ 'is-delisted': isRegionDelisted(song, 'JPN') }"
                   effect="dark"
                   round
                   size="small"
                 >
-                  JPN {{ song.regions.JPN ? "收录" : "未收录" }}
+                  JPN {{ song.regions.JPN ? "收录" : regionalStatus(song, "JPN") }}
                 </el-tag>
                 <el-tag
-                  :type="song.regions.EXP ? 'warning' : 'info'"
+                  :type="regionalTagType(song, 'EXP')"
+                  :class="{ 'is-delisted': isRegionDelisted(song, 'EXP') }"
                   effect="dark"
                   round
                   size="small"
                 >
-                  EXP {{ song.regions.EXP ? "收录" : "未收录" }}
+                  EXP {{ song.regions.EXP ? "收录" : regionalStatus(song, "EXP") }}
                 </el-tag>
                 <el-tag
-                  :type="song.regions.CHN ? 'danger' : 'info'"
+                  :type="regionalTagType(song, 'CHN')"
+                  :class="{ 'is-delisted': isRegionDelisted(song, 'CHN') }"
                   effect="dark"
                   round
                   size="small"
                 >
-                  CHN {{ song.regions.CHN ? "收录" : "未收录" }}
+                  CHN {{ song.regions.CHN ? "收录" : regionalStatus(song, "CHN") }}
                 </el-tag>
               </div>
 
@@ -739,7 +757,11 @@ onUnmounted(() => {
                   {{ selectedSong.regions[region] ? "" : "收录结束" }}
                 </el-timeline-item>
               </el-timeline>
-              <div class="detail-difficulties" aria-label="谱面等级">
+              <div
+                class="detail-difficulties"
+                :class="{ 'is-delisted': isRegionDelisted(selectedSong, region) }"
+                aria-label="谱面等级"
+              >
                 <div v-for="item in DIFFICULTIES" :key="item.key" class="chart-detail-entry">
                   <span
                     class="difficulty-chip"
@@ -747,16 +769,18 @@ onUnmounted(() => {
                     :title="item.label"
                   >
                     <b>{{ item.shortLabel }}</b>
-                    {{ selectedSong.regions[region]?.levels[item.key] || "—" }}
+                    {{ getRegionalSong(selectedSong, region)?.levels[item.key] || "—" }}
                   </span>
-                  <small v-if="selectedSong.regions[region]?.levels[item.key]">
+                  <small v-if="getRegionalSong(selectedSong, region)?.levels[item.key]">
                     {{
-                      formatChartUpdatedAt(selectedSong.regions[region]?.levelUpdatedAt[item.key])
+                      formatChartUpdatedAt(
+                        getRegionalSong(selectedSong, region)?.levelUpdatedAt[item.key],
+                      )
                     }}
                   </small>
                 </div>
                 <div
-                  v-for="(chart, index) in selectedSong.regions[region]?.worldEnd ?? []"
+                  v-for="(chart, index) in getRegionalSong(selectedSong, region)?.worldEnd ?? []"
                   :key="`${chart.kanji}-${chart.stars}-${index}`"
                   class="chart-detail-entry"
                 >
@@ -771,7 +795,7 @@ onUnmounted(() => {
                   <small>
                     {{
                       formatChartUpdatedAt(
-                        selectedSong.regions[region]?.levelUpdatedAt[
+                        getRegionalSong(selectedSong, region)?.levelUpdatedAt[
                           `we:${chart.kanji}|${chart.stars}`
                         ],
                       )
