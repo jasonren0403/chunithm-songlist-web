@@ -1,6 +1,9 @@
 import assert from "node:assert/strict"
 import test from "node:test"
-import { getSupersededCoverHashes } from "./catalog-assets.mjs"
+import { mkdtemp, mkdir, writeFile, readFile, rm } from "node:fs/promises"
+import { tmpdir } from "node:os"
+import { join } from "node:path"
+import { deduplicateJpnExpCovers, getSupersededCoverHashes } from "./catalog-assets.mjs"
 import { mergeRegionalSongs } from "../src/catalog-merge.mjs"
 
 test("remove old cover hashes only when a current song changes its image", () => {
@@ -77,4 +80,33 @@ test("merge repeated regional rows and retain unique WORLD'S END charts", () => 
     { kanji: "避", stars: "7" },
     { kanji: "狂", stars: "7" },
   ])
+})
+
+test("deduplicate identical JPN/EXP cover bytes and preserve differing EXP covers", async () => {
+  const imageDir = await mkdtemp(join(tmpdir(), "chuni-covers-"))
+  await mkdir(join(imageDir, "jpn"), { recursive: true })
+  await mkdir(join(imageDir, "exp"), { recursive: true })
+  await writeFile(join(imageDir, "jpn", "shared.jpg"), "shared-cover")
+  await writeFile(join(imageDir, "exp", "shared-exp.jpg"), "shared-cover")
+  await writeFile(join(imageDir, "exp", "different-exp.jpg"), "exp-only")
+
+  const jpnCatalog = [{ id: "1", image: "images/jpn/shared.jpg" }]
+  const expCatalog = [
+    { id: "1", image: "images/exp/shared-exp.jpg" },
+    { id: "2", image: "images/exp/different-exp.jpg" },
+  ]
+
+  try {
+    const result = await deduplicateJpnExpCovers(imageDir, jpnCatalog, expCatalog)
+    assert.equal(expCatalog[0].image, "images/jpn/shared.jpg")
+    assert.equal(expCatalog[1].image, "images/exp/different-exp.jpg")
+    assert.equal(result.repointed, 1)
+    assert.equal(result.removed, 1)
+    await assert.rejects(() => readFile(join(imageDir, "exp", "shared-exp.jpg")), {
+      code: "ENOENT",
+    })
+    assert.equal(await readFile(join(imageDir, "exp", "different-exp.jpg"), "utf8"), "exp-only")
+  } finally {
+    await rm(imageDir, { recursive: true, force: true })
+  }
 })

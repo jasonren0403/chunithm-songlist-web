@@ -3,7 +3,11 @@ import { mkdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises"
 import { dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 import { applyCatalogChanges, resolveChangeTimestamp } from "./catalog-changes.mjs"
-import { getSupersededCoverHashes, normalizeTitle } from "./catalog-assets.mjs"
+import {
+  deduplicateJpnExpCovers,
+  getSupersededCoverHashes,
+  normalizeTitle,
+} from "./catalog-assets.mjs"
 import { createCoverRequestUrl, parseCoverImageReference } from "./cover-requests.mjs"
 import {
   applyExpJapaneseMirrors,
@@ -15,6 +19,7 @@ import { parseLxnsCatalog } from "./lxns-catalog.mjs"
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..")
 const DATA_DIR = join(ROOT, "public", "data")
 const IMAGE_DIR = join(ROOT, "public", "images")
+const COVER_CACHE_FILE = join(ROOT, ".chuni-cover-cache.json")
 const CONCURRENCY = 12
 const RETRIES = 3
 
@@ -56,7 +61,7 @@ async function fetchWithRetry(url, label, options = {}) {
   for (let attempt = 1; attempt <= RETRIES; attempt += 1) {
     try {
       const response = await fetch(url, { ...options, signal: AbortSignal.timeout(30_000) })
-      if (response.ok) return response
+      if (response.ok || response.status === 304) return response
       throw new HttpError(response.status)
     } catch (error) {
       lastError = error
@@ -129,6 +134,16 @@ async function fileExists(filePath) {
   }
 }
 
+async function readCoverCache() {
+  if (!(await fileExists(COVER_CACHE_FILE))) return {}
+  const cache = JSON.parse(await readFile(COVER_CACHE_FILE, "utf8"))
+  return cache && typeof cache === "object" && !Array.isArray(cache) ? cache : {}
+}
+
+async function writeCoverCache(cache) {
+  await writeFile(COVER_CACHE_FILE, `${JSON.stringify(cache, null, 2)}\n`, "utf8")
+}
+
 function removedCatalogPath(region) {
   return join(DATA_DIR, `removed-${region.name}.json`)
 }
@@ -166,11 +181,24 @@ function formatChangeStats(changeStats, changeTimestamp) {
   return `新增 ${changeStats.added} 首、调整 ${changeStats.updated} 首、下架 ${changeStats.removed} 首（累计下架 ${changeStats.removedSongs.length} 首）${hasChanges ? `，标记时间 ${formatBeijingTime(changeTimestamp)}` : ""}`
 }
 
-async function downloadCover(region, image, forceRefreshCovers) {
+async function downloadCover(region, image, forceRefreshCovers, coverCache) {
   const { filename } = parseCoverImageReference(image)
   const targetDir = join(IMAGE_DIR, region.name)
   const targetPath = join(targetDir, filename)
   const cached = await fileExists(targetPath)
+  const cacheKey = `${region.name}:${image}`
+  const cachedHeaders = coverCache[cacheKey]
+  const conditionalHeaders =
+    !forceRefreshCovers && cachedHeaders
+      ? {
+          ...(typeof cachedHeaders.etag === "string"
+            ? { "if-none-match": cachedHeaders.etag }
+            : {}),
+          ...(typeof cachedHeaders.lastModified === "string"
+            ? { "if-modified-since": cachedHeaders.lastModified }
+            : {}),
+        }
+      : {}
 
   let response
   try {
@@ -178,8 +206,12 @@ async function downloadCover(region, image, forceRefreshCovers) {
       createCoverRequestUrl(region.imageBaseUrl, image),
       `${region.label} 封面 ${image}`,
       {
-        method: "HEAD",
-        headers: forceRefreshCovers ? { "cache-control": "no-cache" } : undefined,
+        headers:
+          forceRefreshCovers || Object.keys(conditionalHeaders).length === 0
+            ? forceRefreshCovers
+              ? { "cache-control": "no-cache" }
+              : undefined
+            : conditionalHeaders,
       },
     )
   } catch (error) {
@@ -191,29 +223,37 @@ async function downloadCover(region, image, forceRefreshCovers) {
     throw error
   }
 
+  if (response.status === 304) {
+    if (cached) return "cached"
+    throw new Error(`${region.label} 封面 ${image} 返回 304，但本地文件不存在`)
+  }
+
   const contentType = response.headers.get("content-type") ?? ""
   if (!contentType.startsWith("image/")) {
     throw new Error(
       `${region.label} 封面 ${image} 返回了非图片内容（${contentType || "未知类型"}）`,
     )
   }
-  if (cached && !forceRefreshCovers) return "cached"
-
-  response = await fetchWithRetry(
-    createCoverRequestUrl(region.imageBaseUrl, image),
-    `${region.label} 封面 ${image}`,
-    { headers: forceRefreshCovers ? { "cache-control": "no-cache" } : undefined },
-  )
-  const imageContentType = response.headers.get("content-type") ?? ""
-  if (!imageContentType.startsWith("image/")) {
-    throw new Error(
-      `${region.label} 封面 ${image} 返回了非图片内容（${imageContentType || "未知类型"}）`,
-    )
-  }
 
   const imageBytes = Buffer.from(await response.arrayBuffer())
   if (imageBytes.length === 0) {
     throw new Error(`${region.label} 封面 ${image} 内容为空`)
+  }
+
+  const etag = response.headers.get("etag")
+  const lastModified = response.headers.get("last-modified")
+  if (etag || lastModified) {
+    coverCache[cacheKey] = {
+      ...(etag ? { etag } : {}),
+      ...(lastModified ? { lastModified } : {}),
+    }
+  } else {
+    delete coverCache[cacheKey]
+  }
+
+  if (cached && !forceRefreshCovers) {
+    const existingBytes = await readFile(targetPath)
+    if (existingBytes.equals(imageBytes)) return "cached"
   }
 
   await mkdir(targetDir, { recursive: true })
@@ -223,7 +263,13 @@ async function downloadCover(region, image, forceRefreshCovers) {
   return "downloaded"
 }
 
-async function downloadCovers(region, catalog, forceRefreshCovers, skippedSongIds = new Set()) {
+async function downloadCovers(
+  region,
+  catalog,
+  forceRefreshCovers,
+  skippedSongIds = new Set(),
+  coverCache = {},
+) {
   const songImages = catalog
     .filter((song) => !skippedSongIds.has(String(song.id)))
     .map((song) => ({
@@ -249,7 +295,7 @@ async function downloadCovers(region, catalog, forceRefreshCovers, skippedSongId
       if (index >= images.length) return
 
       try {
-        const result = await downloadCover(region, images[index], forceRefreshCovers)
+        const result = await downloadCover(region, images[index], forceRefreshCovers, coverCache)
         if (result === "downloaded") {
           downloaded += 1
         } else if (result === "missing") {
@@ -300,7 +346,7 @@ async function writeCatalog(region, catalog) {
   await rename(temporaryPath, targetPath)
 }
 
-async function syncRegion(region, forceRefreshCovers) {
+async function syncRegion(region, forceRefreshCovers, coverCache) {
   console.log(`${region.label}: 正在下载曲库…`)
   const previousCatalog = await readPreviousCatalog(region)
   const { rows, lastModified } = await fetchCatalog(region)
@@ -313,7 +359,7 @@ async function syncRegion(region, forceRefreshCovers) {
     }
     mirroredIds = getExpJapaneseMirrorIds()
   }
-  const coverStats = await downloadCovers(region, rows, forceRefreshCovers, mirroredIds)
+  const coverStats = await downloadCovers(region, rows, forceRefreshCovers, mirroredIds, coverCache)
   if (region.name === "exp") {
     useExpJapaneseCovers(rows, japaneseCovers, coverStats)
   }
@@ -357,9 +403,13 @@ console.log(
 
 await mkdir(DATA_DIR, { recursive: true })
 
+const coverCache = await readCoverCache()
 const results = await Promise.all(
-  selectedRegions.map((name) => syncRegion({ ...REGIONS[name], name }, forceRefreshCovers)),
+  selectedRegions.map((name) =>
+    syncRegion({ ...REGIONS[name], name }, forceRefreshCovers, coverCache),
+  ),
 )
+await writeCoverCache(coverCache)
 
 const syncTime = Date.now()
 for (const result of results) {
@@ -381,6 +431,14 @@ for (const result of results) {
 
 for (const { region, catalog } of results) {
   await writeCatalog(region, catalog)
+}
+
+const jpnResult = results.find(({ region }) => region.name === "jpn")
+const expResult = results.find(({ region }) => region.name === "exp")
+if (expResult) {
+  const jpnCatalog = jpnResult?.catalog ?? (await readPreviousCatalog(REGIONS.jpn))
+  await deduplicateJpnExpCovers(IMAGE_DIR, jpnCatalog, expResult.catalog)
+  await writeCatalog(expResult.region, expResult.catalog)
 }
 
 for (const {
