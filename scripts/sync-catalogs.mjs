@@ -5,6 +5,11 @@ import { fileURLToPath } from "node:url"
 import { applyCatalogChanges, resolveChangeTimestamp } from "./catalog-changes.mjs"
 import { getSupersededCoverHashes, normalizeTitle } from "./catalog-assets.mjs"
 import { createCoverRequestUrl, parseCoverImageReference } from "./cover-requests.mjs"
+import {
+  applyExpJapaneseMirrors,
+  getExpJapaneseMirrorIds,
+  useExpJapaneseCovers,
+} from "./exp-jpn-mirrors.mjs"
 import { parseLxnsCatalog } from "./lxns-catalog.mjs"
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..")
@@ -218,12 +223,14 @@ async function downloadCover(region, image, forceRefreshCovers) {
   return "downloaded"
 }
 
-async function downloadCovers(region, catalog, forceRefreshCovers) {
-  const songImages = catalog.map((song) => ({
-    key: normalizeTitle(song.title),
-    image: parseCoverImageReference(song.image).filename,
-    sourceImage: song.image,
-  }))
+async function downloadCovers(region, catalog, forceRefreshCovers, skippedSongIds = new Set()) {
+  const songImages = catalog
+    .filter((song) => !skippedSongIds.has(String(song.id)))
+    .map((song) => ({
+      key: normalizeTitle(song.title),
+      image: parseCoverImageReference(song.image).filename,
+      sourceImage: song.image,
+    }))
   const images = [...new Set(songImages.map(({ sourceImage }) => sourceImage).filter(Boolean))]
   if (images.length > 0 && !(await fileExists(join(IMAGE_DIR, ".git")))) {
     console.warn(
@@ -297,7 +304,19 @@ async function syncRegion(region, forceRefreshCovers) {
   console.log(`${region.label}: 正在下载曲库…`)
   const previousCatalog = await readPreviousCatalog(region)
   const { rows, lastModified } = await fetchCatalog(region)
-  const coverStats = await downloadCovers(region, rows, forceRefreshCovers)
+  const japaneseCovers = new Map()
+  let mirroredIds = new Set()
+  if (region.name === "exp") {
+    const japaneseCatalog = await readPreviousCatalog(REGIONS.jpn)
+    for (const [id, coverPath] of applyExpJapaneseMirrors(rows, japaneseCatalog)) {
+      japaneseCovers.set(id, coverPath)
+    }
+    mirroredIds = getExpJapaneseMirrorIds()
+  }
+  const coverStats = await downloadCovers(region, rows, forceRefreshCovers, mirroredIds)
+  if (region.name === "exp") {
+    useExpJapaneseCovers(rows, japaneseCovers, coverStats)
+  }
   return { region, catalog: rows, previousCatalog, coverStats, lastModified }
 }
 
