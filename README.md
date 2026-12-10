@@ -22,7 +22,7 @@ git submodule update --init --recursive
 - **没有权限的公开克隆者**：直接 `git clone` 即可，站点照常构建（无封面时显示占位图）。若想本地也有封面，执行 `pnpm run sync:data` 会从官方 CDN 拉取到本地 `public/images/`，该路径已在 `.gitignore` 中忽略，不会进入仓库。
 - **部署**：产物中的封面来自构建时的 `public/images`，与仓库是否公开无关。
 
-`sync:data` 从官方曲库下载最新数据和全部可用封面，写入 `public/data/`、`public/images/jpn/` 和 `public/images/exp/`；国服曲库从 lxns API 下载并写入 `public/data/catalog-chn.json`。支持传入区服参数以缩小更新范围，如 `pnpm sync:data chn` 仅同步国服、`pnpm sync:data jpn exp` 只同步日区与国际区；不传参数时同步全部区服。新增曲目及其封面可通过再次运行此命令同步；已有封面会先检查源站并复用。与上次数据相比，只有同一首仍在曲库中的歌曲更换了封面 hash 时才清理旧封面；已下架歌曲的旧封面会保留。若封面源站返回 404，该区服不再引用该封面，页面按 JPN、EXP、CHN 顺序尝试其他区服封面；若均不可用，则显示本地占位图。国服不单独下载封面：国服曲库目前是 JPN/EXP 的子集，封面直接复用其他区服（lxns 图床有访问频率限制，也避免了重复存储）。
+`sync:data` 从官方曲库下载最新数据和全部可用封面，写入 `public/data/`、`public/images/jpn/` 和 `public/images/exp/`；国服曲库从 lxns API 下载并写入 `public/data/catalog-chn.json`。支持传入区服参数以缩小更新范围，如 `pnpm sync:data chn` 仅同步国服、`pnpm sync:data jpn exp` 只同步日区与国际区；不传参数时同步全部区服。新增曲目及其封面可通过再次运行此命令同步；已有封面会先检查源站并复用。如需强制重新下载所选 JPN/EXP 区服的全部封面，可运行 `pnpm sync:data jpn exp --refresh-covers`。源曲库 `image` 字段中的查询参数会原样用于封面请求，写入 catalog 的仍是本地相对路径。与上次数据相比，只有同一首仍在曲库中的歌曲更换了封面 hash 时才清理旧封面；已下架歌曲的旧封面会保留。若封面源站返回 404，该区服不再引用该封面，页面按 JPN、EXP、CHN 顺序尝试其他区服封面；若均不可用，则显示本地占位图。国服不单独下载封面：国服曲库目前是 JPN/EXP 的子集，封面直接复用其他区服（lxns 图床有访问频率限制，也避免了重复存储）。
 
 - JPN: `https://chunithm.sega.jp/storage/json/music.json`
 - EXP: `https://chunithm.sega.com/assets/data/music.json`
@@ -30,7 +30,7 @@ git submodule update --init --recursive
 
 每次同步会自动对比本地上次曲库并标记变更：首次出现的条目写入 `added_at`；SEGA 曲库中等级、封面等内容发生变化时写入 `updated_at`（`newflag` 例行翻转不计入变更），该日期取响应头 `Last-Modified`（文件真实修改时间）所在日，缺失时退回检测日。JPN、EXP、CHN 每首曲目在各自曲库 JSON 中只存一行；各难度的日期记录在 `level_updated_at`：Basic、Advanced、Expert、Master 分别记录变更日期；ULTIMA 与每张 WORLD'S END 谱面分别使用各自日期。CHN 使用 LXNS 的 `release_date`，SEGA 曲库则使用对应同步日期。已有曲目后续追加 ULTIMA、WORLD'S END 或普通难度时，只更新新增谱面的日期，保留已有谱面的日期，无论 WORLD'S END 还是普通难度先出现。检测到曲目下架时会将其从曲库文件移除，并以完整快照记录到 `public/data/removed-jpn.json`、`removed-exp.json` 或 `removed-chn.json`（含 `removed_at`）；曲目重新上架时撤销下架记录并重新标记 `added_at`。时间戳均为 Unix 毫秒数，并统一归一为对应日期（UTC+8）的 10:00，同一天内多次同步幂等。
 
-仓库内置 GitHub Actions 工作流 `.github/workflows/sync-catalogs.yml`：每周四 10:30（UTC+8）自动全量同步，先运行同步脚本测试再执行；发现曲库或封面变化时**不直接推默认分支**，而是先把封面提交到私有封面仓，再在主仓创建（或更新已存在的）Pull Request 更新 submodule 指针，审核后手动合并；重复触发只会刷新同一个 PR。工作流需要配置 `COVERS_TOKEN` secret（对主仓与封面仓均有读写权限的 PAT），否则私有封面仓的 submodule 无法拉取。也可在 Actions 页面手动触发，通过 `regions` 参数指定同步范围——`all`（默认）或以空格/逗号分隔的 `jpn`、`exp`、`chn` 列表，非法区服名会直接报错。
+仓库内置 GitHub Actions 工作流 `.github/workflows/sync-catalogs.yml`：每周四 10:30（UTC+8）自动全量同步，先运行同步脚本测试再执行；发现曲库或封面变化时**不直接推默认分支**，而是先把封面提交到私有封面仓，再在主仓创建（或更新已存在的）Pull Request 更新 submodule 指针，审核后手动合并；重复触发只会刷新同一个 PR。工作流需要配置 `COVERS_TOKEN` secret（对主仓与封面仓均有读写权限的 PAT），否则私有封面仓的 submodule 无法拉取。也可在 Actions 页面手动触发，通过 `regions` 参数指定同步范围——`all`（默认）或以空格/逗号分隔的 `jpn`、`exp`、`chn` 列表，非法区服名会直接报错；勾选 `refresh_covers` 可强制重新下载所选 JPN/EXP 区服的全部封面。
 
 PR 的标题与正文会随每次运行刷新（标题形如 `chore(data): sync catalogs 2026-10-22 (jpn,exp,chn)`，日期取 UTC+8）。同步分支基于 `main` 重建，因此 PR 始终反映**最近一次运行的同步范围**：只同步部分区服时，其余区服会回到 `main` 的状态；若要一次评审全部变更，请用 `regions=all` 触发。
 

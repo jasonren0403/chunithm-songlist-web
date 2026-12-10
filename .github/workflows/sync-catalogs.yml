@@ -10,6 +10,10 @@ on:
         description: "同步区服：all，或以空格/逗号分隔的 jpn、exp、chn 列表"
         type: string
         default: all
+      refresh_covers:
+        description: "强制重新下载所选 JPN/EXP 区服的全部封面"
+        type: boolean
+        default: false
   # main 上的曲库/封面变化会让已开启的同步 PR 基点过期、产生冲突：
   # 自动重建该 PR 的分支（分支始终基于最新 main 生成）
   push:
@@ -32,6 +36,7 @@ jobs:
     timeout-minutes: 20
     env:
       REGIONS_INPUT: ${{ inputs.regions }}
+      REFRESH_COVERS: ${{ inputs.refresh_covers }}
       COVERS_REPO: jasonren0403/chunithm-songlist-covers
     steps:
       - name: Check covers token
@@ -66,10 +71,14 @@ jobs:
           if [ "$regions" != "all" ]; then
             args="$(echo "$regions" | tr ',' ' ')"
           fi
+          refresh_args=""
+          if [ "${REFRESH_COVERS:-false}" = "true" ]; then
+            refresh_args="--refresh-covers"
+          fi
           echo "ARGS=$args" >> "$GITHUB_ENV"
           # 脚本自身会校验区服名，非法值直接报错退出
           # shellcheck disable=SC2086
-          node scripts/sync-catalogs.mjs $args 2>&1 | tee sync.log
+          node scripts/sync-catalogs.mjs $args $refresh_args 2>&1 | tee sync.log
 
       # 封面在独立的 covers 仓（submodule），改动先提交到该仓，再回写主仓指针
       - name: Commit cover updates to the covers repo

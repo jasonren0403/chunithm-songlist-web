@@ -4,6 +4,7 @@ import { dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 import { applyCatalogChanges, resolveChangeTimestamp } from "./catalog-changes.mjs"
 import { getSupersededCoverHashes, normalizeTitle } from "./catalog-assets.mjs"
+import { createCoverRequestUrl, parseCoverImageReference } from "./cover-requests.mjs"
 import { parseLxnsCatalog } from "./lxns-catalog.mjs"
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..")
@@ -82,10 +83,7 @@ async function fetchCatalog(region) {
         typeof song === "object" &&
         typeof song.title === "string" &&
         typeof song.catname === "string" &&
-        typeof song.image === "string" &&
-        /^[\w.-]+$/.test(song.image) &&
-        song.image !== "." &&
-        song.image !== "..",
+        parseCoverImageReference(song.image) !== null,
     )
   ) {
     throw new Error(`${region.label} 曲库数据格式异常，未写入本地数据`)
@@ -163,17 +161,21 @@ function formatChangeStats(changeStats, changeTimestamp) {
   return `新增 ${changeStats.added} 首、调整 ${changeStats.updated} 首、下架 ${changeStats.removed} 首（累计下架 ${changeStats.removedSongs.length} 首）${hasChanges ? `，标记时间 ${formatBeijingTime(changeTimestamp)}` : ""}`
 }
 
-async function downloadCover(region, image) {
+async function downloadCover(region, image, forceRefreshCovers) {
+  const { filename } = parseCoverImageReference(image)
   const targetDir = join(IMAGE_DIR, region.name)
-  const targetPath = join(targetDir, image)
+  const targetPath = join(targetDir, filename)
   const cached = await fileExists(targetPath)
 
   let response
   try {
     response = await fetchWithRetry(
-      new URL(encodeURIComponent(image), region.imageBaseUrl),
+      createCoverRequestUrl(region.imageBaseUrl, image),
       `${region.label} 封面 ${image}`,
-      { method: "HEAD" },
+      {
+        method: "HEAD",
+        headers: forceRefreshCovers ? { "cache-control": "no-cache" } : undefined,
+      },
     )
   } catch (error) {
     if (error instanceof Error && error.cause instanceof HttpError && error.cause.status === 404) {
@@ -190,11 +192,12 @@ async function downloadCover(region, image) {
       `${region.label} 封面 ${image} 返回了非图片内容（${contentType || "未知类型"}）`,
     )
   }
-  if (cached) return "cached"
+  if (cached && !forceRefreshCovers) return "cached"
 
   response = await fetchWithRetry(
-    new URL(encodeURIComponent(image), region.imageBaseUrl),
+    createCoverRequestUrl(region.imageBaseUrl, image),
     `${region.label} 封面 ${image}`,
+    { headers: forceRefreshCovers ? { "cache-control": "no-cache" } : undefined },
   )
   const imageContentType = response.headers.get("content-type") ?? ""
   if (!imageContentType.startsWith("image/")) {
@@ -215,12 +218,13 @@ async function downloadCover(region, image) {
   return "downloaded"
 }
 
-async function downloadCovers(region, catalog) {
+async function downloadCovers(region, catalog, forceRefreshCovers) {
   const songImages = catalog.map((song) => ({
     key: normalizeTitle(song.title),
-    image: song.image,
+    image: parseCoverImageReference(song.image).filename,
+    sourceImage: song.image,
   }))
-  const images = [...new Set(songImages.map(({ image }) => image).filter(Boolean))]
+  const images = [...new Set(songImages.map(({ sourceImage }) => sourceImage).filter(Boolean))]
   if (images.length > 0 && !(await fileExists(join(IMAGE_DIR, ".git")))) {
     console.warn(
       "警告：封面 submodule 未初始化，封面将下载到本地 public/images/（不会提交到仓库）。" +
@@ -238,7 +242,7 @@ async function downloadCovers(region, catalog) {
       if (index >= images.length) return
 
       try {
-        const result = await downloadCover(region, images[index])
+        const result = await downloadCover(region, images[index], forceRefreshCovers)
         if (result === "downloaded") {
           downloaded += 1
         } else if (result === "missing") {
@@ -261,7 +265,8 @@ async function downloadCovers(region, catalog) {
   await Promise.all(workers)
   for (const song of catalog) {
     if (!song.image) continue
-    song.image = missingImages.has(song.image) ? "" : `images/${region.name}/${song.image}`
+    const { filename } = parseCoverImageReference(song.image)
+    song.image = missingImages.has(song.image) ? "" : `images/${region.name}/${filename}`
   }
 
   return {
@@ -288,17 +293,18 @@ async function writeCatalog(region, catalog) {
   await rename(temporaryPath, targetPath)
 }
 
-async function syncRegion(region) {
+async function syncRegion(region, forceRefreshCovers) {
   console.log(`${region.label}: 正在下载曲库…`)
   const previousCatalog = await readPreviousCatalog(region)
   const { rows, lastModified } = await fetchCatalog(region)
-  const coverStats = await downloadCovers(region, rows)
+  const coverStats = await downloadCovers(region, rows, forceRefreshCovers)
   return { region, catalog: rows, previousCatalog, coverStats, lastModified }
 }
 
 function printUsage() {
-  console.log("用法: pnpm sync:data [jpn] [exp] [chn]")
-  console.log("不传参数时同步全部区服；示例: pnpm sync:data chn 仅同步国服曲库。")
+  console.log("用法: pnpm sync:data [jpn] [exp] [chn] [--refresh-covers]")
+  console.log("不传区服时同步全部区服；示例: pnpm sync:data chn 仅同步国服曲库。")
+  console.log("--refresh-covers 会重新下载所选 JPN/EXP 区服的全部封面。")
 }
 
 function resolveSelectedRegions(args) {
@@ -306,10 +312,14 @@ function resolveSelectedRegions(args) {
     printUsage()
     process.exit(0)
   }
-  if (args.length === 0) return Object.keys(REGIONS)
+  const regionArgs = args.filter((arg) => arg !== "--refresh-covers")
+  const forceRefreshCovers = args.includes("--refresh-covers")
+  if (regionArgs.length === 0) {
+    return { selectedRegions: Object.keys(REGIONS), forceRefreshCovers }
+  }
 
   const selected = []
-  for (const arg of args) {
+  for (const arg of regionArgs) {
     const name = arg.trim().toLowerCase()
     if (!Object.hasOwn(REGIONS, name)) {
       console.error(`未知区服或参数 "${arg}"，可用区服: ${Object.keys(REGIONS).join(", ")}`)
@@ -318,16 +328,18 @@ function resolveSelectedRegions(args) {
     }
     if (!selected.includes(name)) selected.push(name)
   }
-  return selected
+  return { selectedRegions: selected, forceRefreshCovers }
 }
 
-const selectedRegions = resolveSelectedRegions(process.argv.slice(2))
-console.log(`本次同步区服: ${selectedRegions.map((name) => REGIONS[name].label).join(", ")}`)
+const { selectedRegions, forceRefreshCovers } = resolveSelectedRegions(process.argv.slice(2))
+console.log(
+  `本次同步区服: ${selectedRegions.map((name) => REGIONS[name].label).join(", ")}${forceRefreshCovers ? "（强制重新下载封面）" : ""}`,
+)
 
 await mkdir(DATA_DIR, { recursive: true })
 
 const results = await Promise.all(
-  selectedRegions.map((name) => syncRegion({ ...REGIONS[name], name })),
+  selectedRegions.map((name) => syncRegion({ ...REGIONS[name], name }, forceRefreshCovers)),
 )
 
 const syncTime = Date.now()
@@ -371,8 +383,9 @@ for (const {
     )
     continue
   }
+  const coverAction = forceRefreshCovers ? "重新下载/更新" : "新增"
   console.log(
-    `${region.label}: ${catalog.length} 首曲目，新增 ${coverStats.downloaded} 张封面（共 ${coverStats.total} 张）${coverStats.removed ? `，清理 ${coverStats.removed} 张封面 hash 已变化的旧图片` : ""}${coverStats.missing ? `，${coverStats.missing} 张封面源站返回 404，将显示其他区服封面或本地占位图` : ""}${coverStats.failed ? `，${coverStats.failed} 张封面因源站不可用未获取，保留引用待下次同步` : ""}；曲目变更：${formatChangeStats(changeStats, changeTimestamp)}`,
+    `${region.label}: ${catalog.length} 首曲目，${coverAction} ${coverStats.downloaded} 张封面（共 ${coverStats.total} 张）${coverStats.removed ? `，清理 ${coverStats.removed} 张封面 hash 已变化的旧图片` : ""}${coverStats.missing ? `，${coverStats.missing} 张封面源站返回 404，将显示其他区服封面或本地占位图` : ""}${coverStats.failed ? `，${coverStats.failed} 张封面因源站不可用未获取，保留引用待下次同步` : ""}；曲目变更：${formatChangeStats(changeStats, changeTimestamp)}`,
   )
 }
 
