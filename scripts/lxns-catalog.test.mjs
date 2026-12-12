@@ -1,6 +1,11 @@
 import assert from "node:assert/strict"
 import { test } from "node:test"
-import { lxnsSongToRawSongs, parseLxnsCatalog } from "./lxns-catalog.mjs"
+import { applyCatalogChanges } from "./catalog-changes.mjs"
+import {
+  applyKnownChnUpstreamExceptions,
+  lxnsSongToRawSongs,
+  parseLxnsCatalog,
+} from "./lxns-catalog.mjs"
 
 test("一个曲目只输出一行并包含全部难度", () => {
   const rows = lxnsSongToRawSongs({
@@ -138,4 +143,52 @@ test("parseLxnsCatalog 拒绝异常数据", () => {
     /CHN 曲库数据格式异常/,
   )
   assert.throws(() => parseLxnsCatalog({ songs: [{ id: 1, title: "A" }] }), /CHN 曲库数据格式异常/)
+})
+
+test("CHN sync preserves luna blu's Ultima chart and keeps the known Tetris tombstone", () => {
+  const lunaBlu = {
+    id: "76",
+    title: "luna blu",
+    lev_ult: "15",
+    level_updated_at: { lev_ult: 1796868000000 },
+  }
+  const tetrisTombstone = { id: "2823", title: "テトリス", removed_at: 1796868000000 }
+  const upstreamRows = [
+    {
+      id: "76",
+      title: "luna blu",
+      lev_ult: "14+",
+      level_updated_at: { lev_ult: 1789005600000 },
+    },
+    { id: "2823", title: "テトリス", lev_bas: "3" },
+  ]
+
+  const catalog = applyKnownChnUpstreamExceptions(upstreamRows, [lunaBlu])
+  const stats = applyCatalogChanges({
+    previousCatalog: [lunaBlu],
+    catalog,
+    previousRemoved: [tetrisTombstone],
+    now: 1800000000000,
+    mergeById: true,
+  })
+
+  assert.equal(catalog.length, 1)
+  assert.equal(catalog[0].lev_ult, "15")
+  assert.equal(catalog[0].level_updated_at.lev_ult, 1796868000000)
+  assert.equal(stats.removedSongs.length, 1)
+  assert.equal(stats.removedSongs[0].id, tetrisTombstone.id)
+  assert.equal(stats.removedSongs[0].removed_at, tetrisTombstone.removed_at)
+})
+
+test("CHN sync restores luna blu's protected chart if LXNS omits the song", () => {
+  const lunaBlu = {
+    id: "76",
+    title: "luna blu",
+    lev_ult: "15",
+    level_updated_at: { lev_ult: 1796868000000 },
+  }
+
+  const catalog = applyKnownChnUpstreamExceptions([], [lunaBlu])
+
+  assert.deepEqual(catalog, [lunaBlu])
 })

@@ -2,6 +2,9 @@ import { canonicalChangeTimestamp } from "./catalog-changes.mjs"
 
 const LEVEL_KEYS = ["lev_bas", "lev_adv", "lev_exp", "lev_mas", "lev_ult"]
 const STANDARD_LEVEL_KEYS = LEVEL_KEYS.slice(0, 4)
+// Upstream currently misreports these CHN records; keep the known local exceptions stable.
+const CHN_IGNORED_SONG_IDS = new Set(["2823"])
+const CHN_PRESERVED_CHARTS = new Map([["76", ["lev_ult"]]])
 
 const emptyLevels = () => Object.fromEntries(LEVEL_KEYS.map((key) => [key, ""]))
 
@@ -112,4 +115,48 @@ export function parseLxnsCatalog(payload) {
   }
 
   return payload.songs.flatMap((song) => lxnsSongToRawSongs(song))
+}
+
+export function applyKnownChnUpstreamExceptions(catalog, previousCatalog) {
+  const previousById = new Map(previousCatalog.map((song) => [String(song.id), song]))
+  const currentById = new Map()
+  const filteredCatalog = []
+  for (const song of catalog) {
+    if (CHN_IGNORED_SONG_IDS.has(String(song.id))) continue
+    const copy = { ...song, level_updated_at: { ...song.level_updated_at } }
+    currentById.set(String(copy.id), copy)
+    filteredCatalog.push(copy)
+  }
+
+  for (const [id, levels] of CHN_PRESERVED_CHARTS) {
+    const previousSong = previousById.get(id)
+    if (!previousSong) continue
+
+    let currentSong = currentById.get(id)
+    if (!currentSong) {
+      currentSong = {
+        ...previousSong,
+        level_updated_at: { ...previousSong.level_updated_at },
+      }
+      filteredCatalog.push(currentSong)
+      currentById.set(id, currentSong)
+    }
+
+    for (const level of levels) {
+      if (Object.hasOwn(previousSong, level)) {
+        currentSong[level] = previousSong[level]
+      } else {
+        delete currentSong[level]
+      }
+
+      const previousDate = previousSong.level_updated_at?.[level]
+      if (previousDate === undefined) {
+        delete currentSong.level_updated_at[level]
+      } else {
+        currentSong.level_updated_at[level] = previousDate
+      }
+    }
+  }
+
+  return filteredCatalog
 }

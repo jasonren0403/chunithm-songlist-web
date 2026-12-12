@@ -14,7 +14,7 @@ import {
   getExpJapaneseMirrorIds,
   useExpJapaneseCovers,
 } from "./exp-jpn-mirrors.mjs"
-import { parseLxnsCatalog } from "./lxns-catalog.mjs"
+import { applyKnownChnUpstreamExceptions, parseLxnsCatalog } from "./lxns-catalog.mjs"
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..")
 const DATA_DIR = join(ROOT, "public", "data")
@@ -271,7 +271,7 @@ async function downloadCovers(
   coverCache = {},
 ) {
   const songImages = catalog
-    .filter((song) => !skippedSongIds.has(String(song.id)))
+    .filter((song) => song.image !== "" && !skippedSongIds.has(String(song.id)))
     .map((song) => ({
       key: normalizeTitle(song.title),
       image: parseCoverImageReference(song.image).filename,
@@ -349,7 +349,11 @@ async function writeCatalog(region, catalog) {
 async function syncRegion(region, forceRefreshCovers, coverCache) {
   console.log(`${region.label}: 正在下载曲库…`)
   const previousCatalog = await readPreviousCatalog(region)
-  const { rows, lastModified } = await fetchCatalog(region)
+  const { rows: fetchedRows, lastModified } = await fetchCatalog(region)
+  const rows =
+    region.name === "chn"
+      ? applyKnownChnUpstreamExceptions(fetchedRows, previousCatalog)
+      : fetchedRows
   const japaneseCovers = new Map()
   let mirroredIds = new Set()
   if (region.name === "exp") {
