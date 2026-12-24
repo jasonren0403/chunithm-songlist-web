@@ -1,8 +1,32 @@
 [
   {
-    "id": "3115",
+    "id": "3189",
     "catname": "POPS & ANIME",
     "newflag": "1",
+    "title": "ムリムリ進化論",
+    "reading": "ムリムリシンカロン",
+    "artist": "ナナヲアカリ「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "9+",
+    "lev_mas": "13+",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/8c5b5ed7a627e35f.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1798077600000,
+      "lev_adv": 1798077600000,
+      "lev_exp": 1798077600000,
+      "lev_mas": 1798077600000
+    },
+    "added_at": 1798077600000
+  },
+  {
+    "id": "3115",
+    "catname": "POPS & ANIME",
+    "newflag": "0",
     "title": "Ex-Otogibanashi (Anime ver.)",
     "reading": "EXOTOGIBANASHIANIMEVER",
     "artist": "ryo (supercell), 月見ヤチヨ (cv.早見沙織)",
@@ -27,7 +51,7 @@
   {
     "id": "3116",
     "catname": "POPS & ANIME",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Reply",
     "reading": "REPLY",
     "artist": "kz, かぐや (cv.夏吉ゆうこ)",
@@ -51,7 +75,7 @@
   {
     "id": "3099",
     "catname": "POPS & ANIME",
-    "newflag": "1",
+    "newflag": "0",
     "title": "IRIS OUT",
     "reading": "IRISOUT",
     "artist": "米津玄師",
@@ -75,7 +99,7 @@
   {
     "id": "3100",
     "catname": "POPS & ANIME",
-    "newflag": "1",
+    "newflag": "0",
     "title": "GO GO PARADISE!!",
     "reading": "GOGOPARADISE",
     "artist": "GRANRODEO",
@@ -99,7 +123,7 @@
   {
     "id": "3101",
     "catname": "POPS & ANIME",
-    "newflag": "1",
+    "newflag": "0",
     "title": "ウィマーマ・サーガ",
     "reading": "ウイマウマサウカ",
     "artist": "しぐれうい (9) vs. しぐれうい (16)",
@@ -3569,9 +3593,57 @@
     "added_at": 1642644000000
   },
   {
-    "id": "3187",
+    "id": "3117",
     "catname": "niconico",
     "newflag": "1",
+    "title": "クローバー♧クラブ -C♧C-",
+    "reading": "クロウハウクラフCC",
+    "artist": "ゆうゆ",
+    "lev_bas": "3",
+    "lev_adv": "6",
+    "lev_exp": "10",
+    "lev_mas": "14",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/84b2d4c035907151.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1798077600000,
+      "lev_adv": 1798077600000,
+      "lev_exp": 1798077600000,
+      "lev_mas": 1798077600000
+    },
+    "added_at": 1798077600000
+  },
+  {
+    "id": "3118",
+    "catname": "niconico",
+    "newflag": "1",
+    "title": "金の聖夜霜雪に朽ちて",
+    "reading": "コカネノセイヤソウセツニクチテ",
+    "artist": "デッドボールP",
+    "lev_bas": "3",
+    "lev_adv": "7",
+    "lev_exp": "10",
+    "lev_mas": "13",
+    "lev_ult": "",
+    "we_kanji": "",
+    "we_star": "",
+    "image": "images/jpn/2f3febe8a5cf99bf.jpg",
+    "world_end": [],
+    "level_updated_at": {
+      "lev_bas": 1798077600000,
+      "lev_adv": 1798077600000,
+      "lev_exp": 1798077600000,
+      "lev_mas": 1798077600000
+    },
+    "added_at": 1798077600000
+  },
+  {
+    "id": "3187",
+    "catname": "niconico",
+    "newflag": "0",
     "title": "メルト CPK! Remix (かぐや ver.)",
     "reading": "メルトCPKREMIX",
     "artist": "ryo (supercell), かぐや (cv.夏吉ゆうこ)",
@@ -3595,7 +3667,7 @@
   {
     "id": "3102",
     "catname": "niconico",
-    "newflag": "1",
+    "newflag": "0",
     "title": "いますぐ輪廻",
     "reading": "イマスクリンネ",
     "artist": "なきそ",
@@ -3619,7 +3691,7 @@
   {
     "id": "3103",
     "catname": "niconico",
-    "newflag": "1",
+    "newflag": "0",
     "title": "バゥムクゥヘン・エンドロゥル",
     "reading": "ハウムクウヘンエントロウル",
     "artist": "雨良 Amala",
@@ -3643,7 +3715,7 @@
   {
     "id": "3104",
     "catname": "niconico",
-    "newflag": "1",
+    "newflag": "0",
     "title": "愛言葉V",
     "reading": "アイコトハV",
     "artist": "DECO*27",
@@ -8486,7 +8558,7 @@
     "lev_adv": "7",
     "lev_exp": "10+",
     "lev_mas": "14",
-    "lev_ult": "",
+    "lev_ult": "15",
     "we_kanji": "",
     "we_star": "",
     "image": "images/jpn/a97de8c3112a6c60.jpg",
@@ -8495,7 +8567,8 @@
       "lev_bas": 1570068000000,
       "lev_adv": 1570068000000,
       "lev_exp": 1570068000000,
-      "lev_mas": 1570068000000
+      "lev_mas": 1570068000000,
+      "lev_ult": 1798077600000
     },
     "added_at": 1570068000000
   },
@@ -11303,7 +11376,7 @@
   {
     "id": "3105",
     "catname": "東方Project",
-    "newflag": "1",
+    "newflag": "0",
     "title": "CENSORED!!",
     "reading": "CENSORED",
     "artist": "t+pazolite",
@@ -17560,7 +17633,7 @@
   {
     "id": "3188",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Triumph & Regret",
     "reading": "TRIUMPHREGRET",
     "artist": "typeMARS",
@@ -17584,7 +17657,7 @@
   {
     "id": "3106",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "終の舞姫",
     "reading": "ツイノマイヒメ",
     "artist": "Se-U-Ra",
@@ -17608,7 +17681,7 @@
   {
     "id": "3107",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "It Go",
     "reading": "ITGO",
     "artist": "answearingmachine",
@@ -17896,7 +17969,7 @@
   {
     "id": "3119",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "サイクルヒット",
     "reading": "サイクルヒツト",
     "artist": "葛西ハーコーズ",
@@ -17920,7 +17993,7 @@
   {
     "id": "3120",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Avenue",
     "reading": "AVENUE",
     "artist": "aran",
@@ -17944,7 +18017,7 @@
   {
     "id": "3121",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Riot in the System feat. 社築",
     "reading": "RIOTINTHESYSTEMFEATヤシロキスク",
     "artist": "Laur & Massive New Krew",
@@ -17968,7 +18041,7 @@
   {
     "id": "3122",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "Sequence Breaker",
     "reading": "SEQUENCEBREAKER",
     "artist": "Kobaryo feat. Shinonome Interface",
@@ -18616,7 +18689,7 @@
   {
     "id": "3096",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "QUATTUORUX",
     "reading": "QUATTUORUX",
     "artist": "打打だいず Vs. Tanchiky Vs. からめる",
@@ -22326,7 +22399,7 @@
   {
     "id": "3108",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "浮世絵横丁",
     "reading": "ウキヨエヨコチヨウ",
     "artist": "魔界都市ニイガタ（黄泉路テヂーモ×dawn-system×かゆき）",
@@ -22350,7 +22423,7 @@
   {
     "id": "3131",
     "catname": "VARIETY",
-    "newflag": "1",
+    "newflag": "0",
     "title": "furioso melodia",
     "reading": "FURIOSOMELODIA",
     "artist": "witch's slave",
@@ -26724,7 +26797,7 @@
   {
     "id": "3097",
     "catname": "ゲキマイ",
-    "newflag": "1",
+    "newflag": "0",
     "title": "OTOGEMA",
     "reading": "OTOGEMA",
     "artist": "ビートまりお",
@@ -41067,7 +41140,7 @@
     "lev_adv": "4",
     "lev_exp": "9",
     "lev_mas": "13",
-    "lev_ult": "",
+    "lev_ult": "15+",
     "we_kanji": "",
     "we_star": "",
     "image": "images/jpn/ed92466dd6f9fe3c.jpg",
@@ -41076,14 +41149,15 @@
       "lev_bas": 1795658400000,
       "lev_adv": 1795658400000,
       "lev_exp": 1795658400000,
-      "lev_mas": 1795658400000
+      "lev_mas": 1795658400000,
+      "lev_ult": 1798077600000
     },
     "added_at": 1795658400000
   },
   {
     "id": "3109",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "薄明アーカイブ",
     "reading": "ハクメイアウカイフ",
     "artist": "雪乃イト feat. ツルシマアンナ",
@@ -41107,7 +41181,7 @@
   {
     "id": "3110",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "冥王",
     "reading": "メイオウ",
     "artist": "d.j.ァネイロ feat.モリスレイ",
@@ -41131,7 +41205,7 @@
   {
     "id": "3111",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "メイクアップ♡マイえんじぇる！",
     "reading": "メイクアツフマイエンシエル",
     "artist": "ハム feat.すずしろ",
@@ -41155,7 +41229,7 @@
   {
     "id": "3112",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "cryonova",
     "reading": "CRYONOVA",
     "artist": "crayvxn",
@@ -41179,7 +41253,7 @@
   {
     "id": "3195",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "RiZiNG ENERZY -Overclock-",
     "reading": "RIZINGENERZYOVERCLOCK",
     "artist": "Reku Mochizuki",
@@ -41203,7 +41277,7 @@
   {
     "id": "3114",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "十万年の孤独",
     "reading": "シユウマンネンノコトク",
     "artist": "tokiwa feat.Es",
@@ -41227,7 +41301,7 @@
   {
     "id": "8336",
     "catname": "niconico",
-    "newflag": "1",
+    "newflag": "0",
     "title": "ウニ",
     "reading": "ウニ",
     "artist": "Adeliae",
@@ -41253,7 +41327,7 @@
   {
     "id": "8337",
     "catname": "POPS & ANIME",
-    "newflag": "1",
+    "newflag": "0",
     "title": "ハイファイ☆デイズ",
     "reading": "ハイフアイテイス",
     "artist": "佐々木千枝、櫻井桃華、市原仁奈、龍崎薫、赤城みりあ「アイドルマスター シンデレラガールズ」",
@@ -41279,7 +41353,7 @@
   {
     "id": "8338",
     "catname": "ORIGINAL",
-    "newflag": "1",
+    "newflag": "0",
     "title": "玩具狂奏曲 -終焉-",
     "reading": "カンクキヨウソウキヨクシユウエン",
     "artist": "きくお",
